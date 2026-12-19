@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GI Explorer (inoffizieller Prototyp)</title>
+  <!-- Inoffizieller Prototyp, unabhängig von der Gesellschaft für Informatik e.V. Data: network.json + events.json. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared.css">
+  <link rel="stylesheet" href="explorer.css">
+</head>
+
+<body>
+  <div class="x-page" id="page">
+    <header class="x-header">
+      <div class="x-wrap x-header-inner">
+        <h1 class="x-title">Wer in der GI arbeitet an deinem Thema?</h1>
+        <button type="button" class="x-help-link" id="helpOpen" aria-controls="helpPanel" aria-expanded="false">
+          <span class="x-help-icon" aria-hidden="true">?</span> So ist die GI aufgebaut
+        </button>
+      </div>
+    </header>
+
+    <div class="x-searchbar" id="searchBar">
+      <div class="x-wrap">
+        <form class="x-search" role="search" id="searchForm">
+          <label class="visually-hidden" for="q">Gruppen und Veranstaltungen der GI durchsuchen</label>
+          <svg class="x-search-icon" viewBox="0 0 20 20" aria-hidden="true">
+            <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="m13 13 4.5 4.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <input id="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
+            placeholder="Thema, Gruppe, Kürzel oder Ort">
+          <kbd class="x-kbd" aria-hidden="true">/</kbd>
+        </form>
+        <div class="x-subline">
+          <p class="x-summary" id="examples"></p>
+          <p class="x-summary" id="summary" role="status"></p>
+        </div>
+      </div>
+    </div>
+
+    <main class="x-wrap x-main" id="main">
+      <p class="x-rolehint" id="roleHint" hidden></p>
+      <p class="x-loading" id="loading">Lade Daten …</p>
+
+      <section class="x-section" id="fbSection" aria-labelledby="fbHeading" hidden>
+        <h2 class="x-section-title" id="fbHeading">Fachbereiche <span class="x-section-sub" id="fbSub"></span></h2>
+        <ul class="x-list" id="fbList"></ul>
+      </section>
+
+      <section class="x-section" id="unitSection" aria-labelledby="unitHeading" hidden>
+        <h2 class="x-section-title" id="unitHeading">Gruppen</h2>
+        <ul class="x-list" id="unitList"></ul>
+      </section>
+
+      <section class="x-section" id="rgSection" aria-labelledby="rgHeading" hidden>
+        <h2 class="x-section-title" id="rgHeading">Regionalgruppen <span class="x-section-sub" id="rgSub"></span></h2>
+        <ul class="x-list" id="rgList"></ul>
+      </section>
+
+      <section class="x-section" id="grSection" aria-labelledby="grHeading" hidden>
+        <h2 class="x-section-title" id="grHeading">Weitere Gremien <span class="x-section-sub" id="grSub"></span></h2>
+        <ul class="x-list" id="grList"></ul>
+      </section>
+
+      <section class="x-section" id="evSection" aria-labelledby="evHeading" hidden>
+        <h2 class="x-section-title" id="evHeading">Veranstaltungen</h2>
+        <ul class="x-events" id="evList"></ul>
+      </section>
+
+      <div class="x-empty" id="emptyState" hidden></div>
+      <p class="x-closed-note" id="closedNote" hidden></p>
+    </main>
+
+    <footer class="x-wrap x-footer">
+      <p id="sourceNote">Inoffizieller Prototyp · Quelle: gi.de</p>
+      <p>
+        <a href="index.html">Veranstaltungskarte</a> ·
+        <a href="https://gi.de/aktuelles/veranstaltungen" target="_blank" rel="noopener noreferrer">gi.de/aktuelles/veranstaltungen</a> ·
+        <a href="https://github.com/marcoheinisch/gi-eventmap-prototype" target="_blank" rel="noopener noreferrer">GitHub-Repository</a>
+      </p>
+    </footer>
+  </div>
+
+  <aside class="x-help" id="helpPanel" aria-labelledby="helpTitle" hidden>
+    <div class="x-help-head">
+      <h2 class="x-help-title" id="helpTitle" tabindex="-1">So ist die GI aufgebaut</h2>
+      <button type="button" class="x-help-close" id="helpClose" aria-label="Hilfe schließen">×</button>
+    </div>
+    <div class="x-help-body" id="helpBody"></div>
+  </aside>
+
+  <script src="shared.js"></script>
+  <script src="explorer.js"></script>
+</body>
+
+</html>

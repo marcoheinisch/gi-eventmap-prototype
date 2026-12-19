@@ -1,0 +1,827 @@
+/* GI Explorer. Colours, fonts and the event entry come from shared.css. */
+
+:root {
+  --x-width: 760px;
+  --x-pad: 16px;
+  --x-surface: #F5F5F1;
+  --x-indent: 28px;
+  --x-help-width: 400px;
+}
+
+@media (min-width: 720px) {
+  :root {
+    --x-pad: 32px;
+  }
+}
+
+/* Keep the layout from jumping when the result list gets short and the scrollbar disappears. */
+html {
+  scrollbar-gutter: stable;
+}
+
+body {
+  color: var(--navy);
+}
+
+.x-wrap {
+  width: 100%;
+  max-width: calc(var(--x-width) + 2 * var(--x-pad));
+  margin: 0 auto;
+  padding: 0 var(--x-pad);
+}
+
+/* ---------- header and search ---------- */
+
+.x-header {
+  padding: 28px 0 2px;
+}
+
+.x-header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 24px;
+}
+
+.x-title {
+  margin: 0;
+  font-size: clamp(26px, 5vw, 34px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.x-searchbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding: 12px 0 8px;
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.x-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.x-search-icon {
+  position: absolute;
+  left: 14px;
+  width: 20px;
+  height: 20px;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.x-search input {
+  width: 100%;
+  min-height: 50px;
+  padding: 0 44px 0 44px;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: var(--x-surface);
+  color: var(--navy);
+  font: inherit;
+  font-size: 17px;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.x-search input::placeholder {
+  color: #8A8A8A;
+}
+
+.x-search input:focus {
+  border-color: var(--navy);
+  background: var(--white);
+  outline: 2px solid var(--navy);
+  outline-offset: -2px;
+}
+
+.x-kbd {
+  position: absolute;
+  right: 12px;
+  padding: 1px 7px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--muted);
+  font: inherit;
+  font-size: 13px;
+  pointer-events: none;
+}
+
+.x-search input:focus~.x-kbd,
+.x-search input:not(:placeholder-shown)~.x-kbd {
+  display: none;
+}
+
+@media (hover: none) {
+  .x-kbd {
+    display: none;
+  }
+}
+
+.x-subline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 16px;
+  min-height: 24px;
+  margin-top: 6px;
+}
+
+.x-summary {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.x-example {
+  font-weight: 600;
+}
+
+.x-summary-link {
+  color: var(--navy);
+  text-underline-offset: 3px;
+}
+
+.x-help-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.x-help-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.x-help-icon,
+.x-q {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 1.5px solid var(--navy);
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* ---------- sections and rows ---------- */
+
+.x-main {
+  padding-top: 8px;
+  padding-bottom: 32px;
+}
+
+.x-loading {
+  color: var(--muted);
+}
+
+.x-section {
+  margin-top: 26px;
+}
+
+.x-section-title {
+  margin: 0 0 4px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.x-section-sub {
+  color: var(--muted);
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.x-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.x-node {
+  border-bottom: 1px solid var(--border);
+}
+
+/* Only top-level rows are separated by lines; nested groups are separated by space. */
+.x-body .x-node {
+  border-bottom: 0;
+}
+
+.x-body .x-row {
+  min-height: 44px;
+  padding: 8px 0;
+}
+
+.x-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 0;
+  border: 0;
+  background: none;
+  color: var(--navy);
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.x-row-link {
+  text-decoration: none;
+}
+
+.x-row:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 2px;
+}
+
+.x-chevron {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  background: no-repeat center / 10px 10px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M3 1.5 6.5 5 3 8.5' fill='none' stroke='%231B2744' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  transition: transform 120ms ease;
+}
+
+.x-row[aria-expanded="true"] .x-chevron {
+  transform: rotate(90deg);
+}
+
+.x-row-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.x-name {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.x-unit .x-name {
+  font-size: 16px;
+}
+
+@media (hover: hover) {
+  .x-row:hover .x-name {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+}
+
+.x-acr {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.x-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 6px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.x-sep {
+  color: var(--faint);
+}
+
+.x-next {
+  color: var(--navy);
+}
+
+.x-next-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-right: 6px;
+  border: 1.5px solid var(--navy);
+  border-radius: 50%;
+  background: var(--yellow);
+  vertical-align: 0;
+}
+
+.x-tag {
+  padding: 0 5px;
+  border: 1px solid var(--faint);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.is-closed .x-name {
+  color: var(--muted);
+}
+
+mark {
+  padding: 0 1px;
+  background: rgba(245, 196, 0, 0.4);
+  color: inherit;
+}
+
+/* ---------- expanded content ---------- */
+
+.x-body {
+  padding: 0 0 14px var(--x-indent);
+}
+
+.x-fb-body {
+  padding-bottom: 8px;
+}
+
+.x-subhead {
+  margin: 12px 0 2px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.x-typehelp,
+.x-parents,
+.x-closed,
+.x-fb-link {
+  margin: 8px 0 6px;
+  color: #444;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.x-nowrap {
+  white-space: nowrap;
+}
+
+/* The [?] follows the text inline, also when the explanation wraps. */
+.x-typehelp .x-q {
+  margin-left: 6px;
+  vertical-align: 1px;
+}
+
+.x-q {
+  flex: 0 0 auto;
+  padding: 0;
+  background: var(--white);
+  color: var(--navy);
+  cursor: pointer;
+}
+
+.x-q:hover,
+.x-q:focus-visible {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.x-closed {
+  color: var(--muted);
+}
+
+.x-events {
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.x-events li {
+  padding: 6px 0;
+}
+
+#evList li {
+  padding: 8px 0;
+}
+
+.x-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 0;
+}
+
+.x-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--navy);
+  background: var(--white);
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.x-btn:hover {
+  background: var(--x-surface);
+}
+
+.x-btn-primary {
+  border-color: var(--yellow);
+  background: var(--yellow);
+  color: #111;
+}
+
+.x-btn-primary:hover {
+  border-color: var(--yellow-hover);
+  background: var(--yellow-hover);
+}
+
+.x-btn .event-external,
+.x-link .event-external {
+  opacity: 1;
+}
+
+.x-btn:focus-visible,
+.x-link:focus-visible,
+.x-inline-link:focus-visible,
+.x-more:focus-visible,
+.x-help-link:focus-visible,
+.x-q:focus-visible,
+.x-help-close:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 2px;
+}
+
+.x-link {
+  color: var(--navy);
+  text-underline-offset: 3px;
+}
+
+.x-inline-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--navy);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.x-muted {
+  color: var(--muted);
+  font-size: 15px;
+  align-self: center;
+}
+
+.x-more {
+  min-height: 40px;
+  margin: 4px 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--navy);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.x-more:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.x-closed-note {
+  margin: 20px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.x-closed-note .x-inline-link {
+  font-weight: 400;
+}
+
+/* ---------- no result ---------- */
+
+.x-empty {
+  margin-top: 28px;
+}
+
+.x-empty-title {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+.x-empty-hint {
+  margin: 0 0 6px;
+  color: var(--muted);
+}
+
+.x-suggestions {
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.x-suggestions li {
+  padding: 6px 0;
+  color: #444;
+}
+
+/* ---------- footer ---------- */
+
+.x-footer {
+  padding-top: 16px;
+  padding-bottom: 32px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.x-footer p {
+  margin: 0 0 4px;
+}
+
+/* ---------- help panel ---------- */
+
+.x-help {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+}
+
+.x-help[hidden] {
+  display: none;
+}
+
+/* Phones: the panel covers the page; the page behind must not scroll along. */
+@media (max-width: 899px) {
+  body.help-open {
+    overflow: hidden;
+  }
+}
+
+.x-help-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px var(--x-pad);
+  border-bottom: 1px solid var(--border);
+}
+
+.x-help-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.x-help-title:focus {
+  outline: none;
+}
+
+.x-help-close {
+  flex: 0 0 auto;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: none;
+  color: var(--navy);
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.x-help-body {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 16px var(--x-pad) 32px;
+}
+
+.x-help-intro {
+  margin: 0 0 18px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.x-axis {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border-left: 4px solid var(--navy);
+  background: var(--x-surface);
+}
+
+.x-axis-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.x-axis-text {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.x-terms {
+  margin: 0;
+}
+
+.x-terms dt {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.x-terms dt:focus {
+  outline: none;
+}
+
+.is-flash {
+  animation: x-flash 1.6s ease-out;
+}
+
+@keyframes x-flash {
+  0% {
+    background: rgba(245, 196, 0, 0.6);
+  }
+
+  100% {
+    background: transparent;
+  }
+}
+
+.x-terms dd {
+  margin: 0;
+  color: #444;
+  font-size: 15px;
+}
+
+.x-count {
+  color: var(--muted);
+}
+
+.x-help-heading {
+  margin: 24px 0 8px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.x-role {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.x-role-who {
+  margin: 0;
+  font-weight: 600;
+}
+
+.x-role-what {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.x-role-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 15px;
+}
+
+.x-role-links li {
+  padding: 3px 0;
+}
+
+/* Wide screens: the panel sits beside the page, which keeps its structure visible. */
+@media (min-width: 900px) {
+  .x-help {
+    inset: 0 0 0 auto;
+    width: var(--x-help-width);
+    border-left: 1px solid var(--border);
+    box-shadow: -8px 0 24px rgba(27, 39, 68, 0.08);
+  }
+
+  body.help-open .x-page {
+    margin-right: var(--x-help-width);
+  }
+
+  .x-help-head,
+  .x-help-body {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .x-chevron,
+  .is-flash {
+    transition: none;
+    animation: none;
+  }
+}
+
+/* ---------- type words with [?] ---------- */
+
+/* Result rows: "Arbeitskreis (?) · Softwaretechnik" sits under the name, outside the row button. */
+.x-row-meta {
+  padding: 0 0 12px var(--x-indent);
+  cursor: pointer;
+}
+
+.has-outside-meta>.x-row {
+  min-height: 0;
+  padding-bottom: 2px;
+}
+
+/* Keyboard focus: one ring around name and type line together. */
+.has-outside-meta>.x-row:focus-visible {
+  outline: none;
+}
+
+.has-outside-meta:has(>.x-row:focus-visible) {
+  outline: 3px solid var(--yellow);
+  outline-offset: 2px;
+}
+
+/* A smaller [?] next to type words in lines and headings. */
+.x-meta .x-q,
+.x-subhead .x-q,
+.x-section-title .x-q {
+  width: 17px;
+  height: 17px;
+  margin-left: 5px;
+  border-width: 1.25px;
+  font-size: 11px;
+  letter-spacing: 0;
+  text-transform: none;
+  vertical-align: 1px;
+}
+
+.x-subhead .x-q {
+  width: 15px;
+  height: 15px;
+  font-size: 10px;
+}
+
+/* Bigger touch area than the visible circle. */
+.x-q {
+  position: relative;
+}
+
+.x-q::after {
+  position: absolute;
+  inset: -12px;
+  content: "";
+}
+
+/* ---------- further committees, role hint ---------- */
+
+.x-overview {
+  padding: 12px 0 4px var(--x-indent);
+  font-size: 15px;
+}
+
+.x-role:focus,
+.x-axis-title:focus {
+  outline: none;
+}
+
+/* "Passender Einstieg: Ich unterrichte Informatik an einer Schule" above the results. */
+.x-rolehint {
+  margin: 18px 0 0;
+  padding: 10px 14px;
+  border-left: 4px solid var(--yellow);
+  background: var(--x-surface);
+  color: #444;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.x-rolehint[hidden] {
+  display: none;
+}

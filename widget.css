@@ -1,0 +1,604 @@
+:root {
+  --widget-max-width: 1200px;
+  --widget-padding-x: 16px;
+  --widget-padding-y: 20px;
+  --filter-bar-height: 0px;
+}
+
+/* More breathing room once the page is wide enough for the side-by-side layout. */
+@media (min-width: 720px) {
+  :root {
+    --widget-padding-x: 32px;
+    --widget-padding-y: 32px;
+  }
+}
+
+.widget {
+  container: widget / inline-size;
+  width: 100%;
+  max-width: var(--widget-max-width);
+  margin: 0 auto;
+  padding: var(--widget-padding-y) var(--widget-padding-x) 24px;
+  background: var(--white);
+}
+
+/* ---------- layout: stacked (narrow) ---------- */
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.map-panel {
+  min-width: 0;
+}
+
+.list-panel {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+/* ---------- map ---------- */
+
+.map-shell {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.map-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 690 / 930;
+  overflow: visible;
+  touch-action: manipulation;
+}
+
+.states path {
+  fill: var(--state);
+  stroke: var(--white);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.marker {
+  cursor: pointer;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.marker-hit {
+  fill: transparent;
+}
+
+.marker-dot {
+  fill: var(--navy);
+  stroke: var(--white);
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 120ms ease, fill 120ms ease;
+}
+
+.marker-count {
+  fill: var(--white);
+  font-weight: 700;
+  pointer-events: none;
+  user-select: none;
+}
+
+.marker-ring {
+  fill: none;
+  stroke: var(--navy);
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.marker:focus-visible .marker-ring {
+  opacity: 1;
+}
+
+@media (hover: hover) {
+  .marker:hover .marker-dot {
+    fill: var(--navy-hover);
+    transform: scale(1.15);
+  }
+}
+
+.marker.is-hinted .marker-dot {
+  fill: var(--yellow);
+  stroke: var(--navy);
+  transform: scale(1.15);
+}
+
+.marker.is-hinted .marker-count {
+  fill: var(--navy);
+}
+
+.marker.is-selected .marker-dot,
+.marker.is-selected:hover .marker-dot {
+  fill: var(--yellow);
+  stroke: var(--navy);
+  stroke-width: 2.5px;
+  transform: scale(1.2);
+}
+
+.marker.is-selected .marker-count {
+  fill: var(--navy);
+}
+
+.marker.is-muted {
+  opacity: 0.35;
+}
+
+.marker.is-muted:hover,
+.marker.is-muted:focus-visible {
+  opacity: 1;
+}
+
+.map-tooltip {
+  position: absolute;
+  z-index: 3;
+  padding: 4px 9px;
+  background: var(--navy);
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translate(-50%, -100%);
+}
+
+/* ---------- filter chips ---------- */
+
+.filter-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  margin: 0 calc(var(--widget-padding-x) * -1);
+  padding: 8px var(--widget-padding-x);
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+/* Chip rows bleed to the screen edge and scroll sideways on narrow screens. */
+.chip-row {
+  display: flex;
+  gap: 8px;
+  margin: 0 calc(var(--widget-padding-x) * -1);
+  padding: 2px 0 2px var(--widget-padding-x);
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Safari ignores padding-right at the end of a scrolling flex row; a spacer keeps the edge gap. */
+.chip-row::after {
+  flex: 0 0 calc(var(--widget-padding-x) - 8px);
+  content: "";
+}
+
+.chip-row::-webkit-scrollbar {
+  display: none;
+}
+
+.chip-row+.chip-row {
+  margin-top: 6px;
+}
+
+.chip {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.chip-count {
+  color: var(--muted);
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (hover: hover) {
+  .chip:hover {
+    border-color: var(--navy);
+  }
+}
+
+.chip:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 1px;
+}
+
+.chip[aria-pressed="true"] {
+  border-color: var(--navy);
+  background: var(--navy);
+  color: var(--white);
+}
+
+.chip[aria-pressed="true"] .chip-count {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.chip:disabled {
+  border-color: var(--border);
+  background: var(--white);
+  color: #BDBDBD;
+  cursor: default;
+}
+
+.chip:disabled .chip-count {
+  color: #BDBDBD;
+}
+
+.chip--city,
+.chip--city[aria-pressed="true"] {
+  border-color: var(--navy);
+  background: var(--yellow);
+  color: #111;
+}
+
+.chip--city .chip-count,
+.chip--city[aria-pressed="true"] .chip-count {
+  color: #111;
+}
+
+.chip-dot {
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--navy);
+  border-radius: 50%;
+  background: var(--yellow);
+}
+
+.chip-clear {
+  margin-left: 2px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.chip[hidden] {
+  display: none;
+}
+
+/* ---------- list ---------- */
+
+.list-scroll-wrap {
+  position: relative;
+}
+
+.event-groups {
+  padding-bottom: 4px;
+}
+
+.month-group+.month-group {
+  margin-top: 6px;
+}
+
+.month-heading {
+  position: sticky;
+  top: var(--filter-bar-height);
+  z-index: 2;
+  margin: 0;
+  padding: 14px 0 8px;
+  background: var(--white);
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.event-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.event-item {
+  position: relative;
+  padding: 0 0 18px 34px;
+}
+
+/* timeline line */
+.event-item::after {
+  position: absolute;
+  top: 12px;
+  bottom: 0;
+  left: 9px;
+  width: 1px;
+  background: var(--timeline);
+  content: "";
+}
+
+.event-item:last-child::after {
+  display: none;
+}
+
+/* timeline dot: filled navy = on the map, hollow = online, grey = abroad or place not given */
+.event-item::before {
+  position: absolute;
+  z-index: 1;
+  top: 3px;
+  left: 2px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #BDBDBD;
+  content: "";
+}
+
+.event-item.is-local::before {
+  background: var(--navy);
+}
+
+.event-item.is-online::before {
+  border: 2px solid var(--navy);
+  background: var(--white);
+}
+
+.empty-state {
+  padding: 20px 0;
+  color: var(--muted);
+}
+
+.empty-state p {
+  margin: 0 0 12px;
+}
+
+.empty-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.text-button {
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--navy);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--navy);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.text-button:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 1px;
+}
+
+/* Ways out of the list: the main exit to gi.de and a quieter link to the GI Explorer.
+   Stacked thumb targets on narrow screens, one row on wide ones.
+   Bottom room so the floating "Karte" button never covers them. */
+.exits {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 16px;
+  margin-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+}
+
+.all-events-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 20px;
+  background: var(--yellow);
+  color: #111;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-decoration: none;
+}
+
+.all-events-button:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 2px;
+}
+
+.all-events-button:hover,
+.all-events-button:focus-visible {
+  background: var(--yellow-hover);
+}
+
+.to-map {
+  position: fixed;
+  right: calc(16px + env(safe-area-inset-right, 0px));
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 6;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(27, 39, 68, 0.25);
+  cursor: pointer;
+}
+
+.to-map[hidden] {
+  display: none;
+}
+
+.to-map:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 2px;
+}
+
+.explorer-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.explorer-link-label {
+  text-decoration: underline;
+  text-decoration-color: var(--yellow);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.explorer-link:hover .explorer-link-label {
+  text-decoration-color: var(--navy);
+}
+
+.explorer-link:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: 2px;
+}
+
+.explorer-link-arrow {
+  transition: transform 0.15s ease;
+}
+
+.explorer-link:hover .explorer-link-arrow {
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .explorer-link-arrow {
+    transition: none;
+  }
+}
+
+/* ---------- layout: side by side (wide container) ---------- */
+
+@container widget (min-width: 720px) {
+  .layout {
+    grid-template-columns: minmax(280px, 2fr) minmax(0, 3fr);
+    gap: 40px;
+    align-items: stretch;
+  }
+
+  .map-shell {
+    max-width: none;
+  }
+
+  /* The list column takes the height of the map column and scrolls inside. */
+  .list-panel {
+    contain: size;
+    min-height: 560px;
+  }
+
+  .filter-bar {
+    position: static;
+    margin: 0;
+    padding: 0 0 10px;
+  }
+
+  .chip-row {
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .chip-row::after {
+    display: none;
+  }
+
+  .chip-row+.chip-row {
+    margin-top: 8px;
+  }
+
+  /* Mouse precision: compact chips and buttons on wide layouts. */
+  .chip,
+  .text-button {
+    min-height: 34px;
+    padding: 0 12px;
+    font-size: 14px;
+  }
+
+  .exits {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 24px;
+    margin-bottom: 0;
+  }
+
+  .all-events-button {
+    min-height: 44px;
+  }
+
+  .list-scroll-wrap {
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  .list-scroll {
+    position: absolute;
+    inset: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 8px;
+  }
+
+  .month-heading {
+    top: 0;
+  }
+
+  /* Fade at the bottom while more events are below. */
+  .list-scroll-wrap::after {
+    position: absolute;
+    right: 8px;
+    bottom: 0;
+    left: 0;
+    height: 48px;
+    background: linear-gradient(rgba(255, 255, 255, 0), var(--white));
+    pointer-events: none;
+    content: "";
+    transition: opacity 150ms ease;
+  }
+
+  .list-scroll-wrap.is-at-end::after {
+    opacity: 0;
+  }
+
+  .to-map {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .marker-dot,
+  .list-scroll-wrap::after {
+    transition: none;
+  }
+}

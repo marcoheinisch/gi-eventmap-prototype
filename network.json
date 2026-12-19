@@ -1,0 +1,4101 @@
+{
+  "source": "gi.de",
+  "asOf": "September 2026",
+  "types": {
+    "FG": "Fachgruppe",
+    "FA": "Fachausschuss",
+    "AK": "Arbeitskreis",
+    "RG": "Regionalgruppe"
+  },
+  "fachbereiche": [
+    {
+      "id": "SYS",
+      "name": "Betriebssysteme, Kommunikationssysteme und Verteilte Systeme",
+      "url": "https://fb-sys.gi.de"
+    },
+    {
+      "id": "DBIS",
+      "name": "Datenbanken und Informationssysteme",
+      "url": "https://fb-dbis.gi.de"
+    },
+    {
+      "id": "GDV",
+      "name": "Graphische Datenverarbeitung",
+      "url": "http://fb-gdv.gi.de"
+    },
+    {
+      "id": "GInf",
+      "name": "Grundlagen der Informatik",
+      "url": "http://fb-ginf.gi.de"
+    },
+    {
+      "id": "RVI",
+      "name": "Informatik in Recht und Öffentlicher Verwaltung",
+      "url": "http://fb-rvi.gi.de"
+    },
+    {
+      "id": "ILW",
+      "name": "Informatik in den Lebenswissenschaften",
+      "url": "http://fb-ilw.gi.de"
+    },
+    {
+      "id": "IAD",
+      "name": "Informatik und Ausbildung / Didaktik der Informatik",
+      "url": "http://fb-iad.gi.de"
+    },
+    {
+      "id": "IUG",
+      "name": "Informatik und Gesellschaft",
+      "url": "http://fb-iug.gi.de"
+    },
+    {
+      "id": "KI",
+      "name": "Künstliche Intelligenz",
+      "url": "https://fb-ki.gi.de"
+    },
+    {
+      "id": "MCI",
+      "name": "Mensch-Computer-Interaktion",
+      "url": "http://fb-mci.gi.de"
+    },
+    {
+      "id": "SICHERHEIT",
+      "name": "Sicherheit, Schutz und Zuverlässigkeit",
+      "url": "http://fb-sicherheit.gi.de"
+    },
+    {
+      "id": "SWT",
+      "name": "Softwaretechnik",
+      "url": "http://fb-swt.gi.de"
+    },
+    {
+      "id": "TI",
+      "name": "Technische Informatik",
+      "url": "https://fb-ti.gi.de"
+    },
+    {
+      "id": "WI",
+      "name": "Wirtschaftsinformatik",
+      "url": "http://fb-wi.gi.de"
+    }
+  ],
+  "units": [
+    {
+      "id": "fg-bs",
+      "type": "FG",
+      "name": "Betriebssysteme",
+      "acronym": "BS",
+      "short": "BS",
+      "acronyms": [
+        "BS"
+      ],
+      "url": "https://www.betriebssysteme.org",
+      "fachbereiche": [
+        "SYS"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-kuvsfg",
+      "type": "FG",
+      "name": "Kommunikation und Verteilte Systeme",
+      "acronym": "KuVS-FG",
+      "short": "KuVS",
+      "acronyms": [
+        "KuVS-FG"
+      ],
+      "url": "https://www.kuvs.de",
+      "fachbereiche": [
+        "SYS"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-db",
+      "type": "FG",
+      "name": "Datenbanksysteme",
+      "acronym": "DB",
+      "short": "DB",
+      "acronyms": [
+        "DB"
+      ],
+      "url": "https://fg-db.gi.de",
+      "fachbereiche": [
+        "DBIS"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-emisa",
+      "type": "FG",
+      "name": "Entwicklungsmethoden für Informationssysteme und deren Anwendung",
+      "acronym": "EMISA",
+      "short": "EMISA",
+      "acronyms": [
+        "EMISA"
+      ],
+      "url": "https://fg-emisa.gi.de",
+      "fachbereiche": [
+        "DBIS"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ir",
+      "type": "FG",
+      "name": "Information Retrieval",
+      "acronym": "IR",
+      "short": "IR",
+      "acronyms": [
+        "IR"
+      ],
+      "url": "https://fg-retrieval.gi.de",
+      "fachbereiche": [
+        "DBIS"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-codata",
+      "type": "AK",
+      "name": "Committee on Data for Science and Technology",
+      "acronym": "CODATA",
+      "short": "CODATA",
+      "acronyms": [
+        "CODATA"
+      ],
+      "url": "https://fg-emisa.gi.de/fachgruppe/arbeitskreise/assoziierte-aks-und-fgen",
+      "fachbereiche": [
+        "DBIS"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akds",
+      "type": "AK",
+      "name": "Data Engineering für Data Science",
+      "acronym": "AK-DS",
+      "short": "",
+      "acronyms": [
+        "AK-DS"
+      ],
+      "url": "https://ak-ds.gi.de",
+      "fachbereiche": [
+        "DBIS"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-grundis",
+      "type": "AK",
+      "name": "Grundlagen von Informationssystemen",
+      "acronym": "GRUNDIS",
+      "short": "GRUNDIS",
+      "acronyms": [
+        "GRUNDIS"
+      ],
+      "url": "http://ak-grundis.gi.de/",
+      "fachbereiche": [
+        "DBIS"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-synthese",
+      "type": "FG",
+      "name": "Bildsynthese",
+      "acronym": "Synthese",
+      "short": "Synthese",
+      "acronyms": [
+        "Synthese"
+      ],
+      "url": "https://fb-gdv.gi.de/fg-synthese",
+      "fachbereiche": [
+        "GDV"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-enc",
+      "type": "FG",
+      "name": "Entertainment Computing",
+      "acronym": "ENC",
+      "short": "ENC",
+      "acronyms": [
+        "ENC"
+      ],
+      "url": "https://fg-enc.gi.de",
+      "fachbereiche": [
+        "GDV",
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-geomproc",
+      "type": "FG",
+      "name": "Geometrieverarbeitung",
+      "acronym": "GeomProc",
+      "short": "GeomProc",
+      "acronyms": [
+        "GeomProc"
+      ],
+      "url": "https://fb-gdv.gi.de/fg-geomproc",
+      "fachbereiche": [
+        "GDV"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-anis",
+      "type": "FG",
+      "name": "Graphische Simulation und Animation",
+      "acronym": "ANIS",
+      "short": "ANIS",
+      "acronyms": [
+        "ANIS"
+      ],
+      "url": "https://fb-gdv.gi.de/fg-anis",
+      "fachbereiche": [
+        "GDV"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-vrar",
+      "type": "FG",
+      "name": "Virtuelle Realität und Augmented Reality",
+      "acronym": "VR&AR",
+      "short": "VR&AR",
+      "acronyms": [
+        "VR&AR"
+      ],
+      "url": "https://fb-gdv.gi.de/fg-vrar",
+      "fachbereiche": [
+        "GDV",
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-vcbmgdv",
+      "type": "FG",
+      "name": "Visual Computing in Biologie und Medizin",
+      "acronym": "VCBM-GDV",
+      "short": "VCBM",
+      "acronyms": [
+        "VCBM-GDV",
+        "VCBM-ILW"
+      ],
+      "url": "https://www.fg-medvis.de",
+      "fachbereiche": [
+        "GDV",
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-vis",
+      "type": "FG",
+      "name": "Visualisierung",
+      "acronym": "VIS",
+      "short": "VIS",
+      "acronyms": [
+        "VIS"
+      ],
+      "url": "https://fb-gdv.gi.de/fg-vis",
+      "fachbereiche": [
+        "GDV"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-cgel",
+      "type": "AK",
+      "name": "Computergraphik und E-Learning",
+      "acronym": "CG&EL",
+      "short": "CG&EL",
+      "acronyms": [
+        "CG&EL",
+        "AK-ELEComp"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "GDV",
+        "IAD"
+      ],
+      "closed": true,
+      "closedNote": "AK 8.10.2014 geschlossen"
+    },
+    {
+      "id": "ak-akvrarl",
+      "type": "AK",
+      "name": "VR/AR-Learning",
+      "acronym": "AK-VR/AR-L",
+      "short": "",
+      "acronyms": [
+        "AK-VR/AR-L"
+      ],
+      "url": "https://ak-vrarl.gi.de",
+      "fachbereiche": [
+        "GDV",
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-algo",
+      "type": "FG",
+      "name": "Algorithmen",
+      "acronym": "ALGO",
+      "short": "",
+      "acronyms": [
+        "ALGO"
+      ],
+      "url": "http://fg-algo.gi.de/",
+      "fachbereiche": [
+        "GInf"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-afs",
+      "type": "FG",
+      "name": "Automaten und Formale Sprachen",
+      "acronym": "AFS",
+      "short": "AFS",
+      "acronyms": [
+        "AFS"
+      ],
+      "url": "http://fg-afs.gi.de",
+      "fachbereiche": [
+        "GInf"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ca",
+      "type": "FG",
+      "name": "Computeralgebra der GI in Kooperation mit DMV und GAMM",
+      "acronym": "CA",
+      "short": "CA",
+      "acronyms": [
+        "CA"
+      ],
+      "url": "http://www.fachgruppe-computeralgebra.de/",
+      "fachbereiche": [
+        "GInf"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ct",
+      "type": "FG",
+      "name": "Concurrency Theory",
+      "acronym": "CT",
+      "short": "CT",
+      "acronyms": [
+        "CT"
+      ],
+      "url": "http://fg-ct.gi.de/",
+      "fachbereiche": [
+        "GInf"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-kp",
+      "type": "FG",
+      "name": "Komplexität",
+      "acronym": "KP",
+      "short": "KP",
+      "acronyms": [
+        "KP"
+      ],
+      "url": "https://fg-kp.gi.de",
+      "fachbereiche": [
+        "GInf"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-loginf",
+      "type": "FG",
+      "name": "Logik in der Informatik",
+      "acronym": "LogInf",
+      "short": "LogInf",
+      "acronyms": [
+        "LogInf"
+      ],
+      "url": "http://fg-loginf.gi.de/",
+      "fachbereiche": [
+        "GInf"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-nn",
+      "type": "FG",
+      "name": "Neuronale Netze",
+      "acronym": "NN",
+      "short": "NN",
+      "acronyms": [
+        "NN"
+      ],
+      "url": "http://www.techfak.uni-bielefeld.de/~bhammer/GINN/",
+      "fachbereiche": [
+        "GInf"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-pn",
+      "type": "FG",
+      "name": "Petrinetze und verwandte Systemmodelle",
+      "acronym": "PN",
+      "short": "PN",
+      "acronyms": [
+        "PN"
+      ],
+      "url": "https://fg-petrinetze.gi.de/",
+      "fachbereiche": [
+        "GInf"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-qc",
+      "type": "FG",
+      "name": "Quantencomputing",
+      "acronym": "QC",
+      "short": "QC",
+      "acronyms": [
+        "QC"
+      ],
+      "url": "https://fg-qc.gi.de/",
+      "fachbereiche": [
+        "GInf"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-thi",
+      "type": "FA",
+      "name": "Theoretische Informatik",
+      "acronym": "ThI",
+      "short": "ThI",
+      "acronyms": [
+        "ThI"
+      ],
+      "url": "https://fb-ginf.gi.de/fachbereich/fa-theoretische-informatik",
+      "fachbereiche": [
+        "GInf"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ri",
+      "type": "FG",
+      "name": "Rechtsinformatik",
+      "acronym": "RI",
+      "short": "RI",
+      "acronyms": [
+        "RI"
+      ],
+      "url": "https://fb-rvi.gi.de/fachgruppen/rechtsinformatik",
+      "fachbereiche": [
+        "RVI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-vi",
+      "type": "FG",
+      "name": "Verwaltungsinformatik",
+      "acronym": "VI",
+      "short": "VI",
+      "acronyms": [
+        "VI"
+      ],
+      "url": "https://fb-rvi.gi.de/fachgruppen/verwaltungsinformatik",
+      "fachbereiche": [
+        "RVI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-ripa",
+      "type": "AK",
+      "name": "Patente",
+      "acronym": "RI-PA",
+      "short": "RI-PA",
+      "acronyms": [
+        "RI-PA"
+      ],
+      "url": "https://ak-patente.gi.de",
+      "fachbereiche": [
+        "RVI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-uibuis",
+      "type": "FG",
+      "name": "Betriebliche Umweltinformationssysteme",
+      "acronym": "UI-BUIS",
+      "short": "UI-BUIS",
+      "acronyms": [
+        "UI-BUIS",
+        "WI-BUIS"
+      ],
+      "url": "https://fa-ui.gi.de/fachausschuss/fachgruppen/fg-buis",
+      "fachbereiche": [
+        "ILW",
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-fabi",
+      "type": "FG",
+      "name": "Bioinformatik",
+      "acronym": "FaBi",
+      "short": "FaBi",
+      "acronyms": [
+        "FaBi"
+      ],
+      "url": "https://bioinformatik.de/de/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-dh",
+      "type": "FG",
+      "name": "Digital Health",
+      "acronym": "DH",
+      "short": "DH",
+      "acronyms": [
+        "DH",
+        "WI-DH"
+      ],
+      "url": "https://fg-wi-dh.gi.de",
+      "fachbereiche": [
+        "ILW",
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-edu",
+      "type": "FG",
+      "name": "Edukation und Simulation",
+      "acronym": "EDU",
+      "short": "EDU",
+      "acronyms": [
+        "EDU"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-gmms",
+      "type": "FG",
+      "name": "Grundlagen und Methoden in Modellbildung und Simulation",
+      "acronym": "GMMS",
+      "short": "GMMS",
+      "acronyms": [
+        "GMMS"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-imbio",
+      "type": "FG",
+      "name": "Informationsmanagement in der Biotechnologie",
+      "acronym": "IMBIO",
+      "short": "IMBIO",
+      "acronyms": [
+        "IMBIO"
+      ],
+      "url": "http://www.imbio.de/imbio/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-mz",
+      "type": "FG",
+      "name": "Medizinische Informatik",
+      "acronym": "MZ",
+      "short": "MZ",
+      "acronyms": [
+        "MZ"
+      ],
+      "url": "https://gmds.de/aktivitaeten/medizinische-informatik/#c1670",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-obml",
+      "type": "FG",
+      "name": "Ontologien in der Biomedizin und den Lebenswissenschaften",
+      "acronym": "OBML",
+      "short": "OBML",
+      "acronyms": [
+        "OBML"
+      ],
+      "url": "https://wiki.imise.uni-leipzig.de/Gruppen/OBML",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-sts",
+      "type": "FG",
+      "name": "Simulation Technischer Systeme",
+      "acronym": "STS",
+      "short": "STS",
+      "acronyms": [
+        "STS"
+      ],
+      "url": "http://www.asim-gi.org/index.php?id=31",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-spl",
+      "type": "FG",
+      "name": "Simulation in Produktion und Logistik",
+      "acronym": "SPL",
+      "short": "SPL",
+      "acronyms": [
+        "SPL"
+      ],
+      "url": "http://www.asim-gi.org/index.php?id=32",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-sugmb",
+      "type": "FG",
+      "name": "Simulation in Umwelt- und Geowissenschaften, Medizin und Biologie",
+      "acronym": "SUGMB",
+      "short": "SUGMB",
+      "acronyms": [
+        "SUGMB"
+      ],
+      "url": "https://fa-ui.gi.de/fachausschuss/fachgruppen/fg-modsim",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-sbw",
+      "type": "FG",
+      "name": "Simulation in der Betriebswirtschaft",
+      "acronym": "SBW",
+      "short": "SBW",
+      "acronyms": [
+        "SBW"
+      ],
+      "url": "http://www.asim-gi.org/index.php?id=33",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-svs",
+      "type": "FG",
+      "name": "Simulation von Verkehrssystemen",
+      "acronym": "SVS",
+      "short": "SVS",
+      "acronyms": [
+        "SVS"
+      ],
+      "url": "http://www.asim-gi.org/index.php?id=34",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-uni",
+      "type": "FG",
+      "name": "Umwelt- und Nachhaltigkeitsinformatik",
+      "acronym": "UNI",
+      "short": "UNI",
+      "acronyms": [
+        "UNI"
+      ],
+      "url": "https://fa-ui.gi.de/fachausschuss/fachgruppen/fg-ui/fg-ui",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-uis",
+      "type": "FG",
+      "name": "Umweltinformationssysteme",
+      "acronym": "UIS",
+      "short": "UIS",
+      "acronyms": [
+        "UIS"
+      ],
+      "url": "https://fa-ui.gi.de/fachausschuss/fachgruppen/fg-ui/fg-ui-1#c97602",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-asim",
+      "type": "FA",
+      "name": "Arbeitsgemeinschaft Simulation",
+      "acronym": "ASIM",
+      "short": "ASIM",
+      "acronyms": [
+        "ASIM"
+      ],
+      "url": "http://www.asim-gi.org/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-fami",
+      "type": "FA",
+      "name": "Medizinische Informatik",
+      "acronym": "FAMI",
+      "short": "FAMI",
+      "acronyms": [
+        "FAMI"
+      ],
+      "url": "https://www.gmds.de/aktivitaeten/medizinische-informatik/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-uifa",
+      "type": "FA",
+      "name": "Umweltinformatik, Informatik für Umweltschutz, Nachhaltige Entwicklung und Risikomanagement",
+      "acronym": "UI-FA",
+      "short": "UI",
+      "acronyms": [
+        "UI-FA"
+      ],
+      "url": "https://fa-ui.gi.de",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akasim",
+      "type": "AK",
+      "name": "Ausbildung in/mit Simulation",
+      "acronym": "AK-ASIM",
+      "short": "",
+      "acronyms": [
+        "AK-ASIM"
+      ],
+      "url": "http://www.asim-gi.org/index.php?id=259",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-gmdsgi5",
+      "type": "AK",
+      "name": "GMDS-AG/GI-AK Medizinische Bild- und Signalverarbeitung",
+      "acronym": "GMDS/GI-5",
+      "short": "",
+      "acronyms": [
+        "GMDS/GI-5"
+      ],
+      "url": "https://www.gmds.de/aktivitaeten/medizinische-informatik/arbeitsgruppenseiten/medizinische-bild-und-signalverarbeitung/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-gmdsgi8",
+      "type": "AK",
+      "name": "GMDS-AG/GI-AK Medizinmanagement",
+      "acronym": "GMDS/GI-8",
+      "short": "",
+      "acronyms": [
+        "GMDS/GI-8"
+      ],
+      "url": "https://www.gmds.de/aktivitaeten/medizinische-informatik/arbeitsgruppenseiten/medizinmanagement-medizin-controlling-qualitaetsmanagement-risikomanagement-prozessmanagment-mmm/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-gmdsgi1",
+      "type": "AK",
+      "name": "GMDS-AG/GI-AK Archivierung von Krankenunterlagen",
+      "acronym": "GMDS/GI-1",
+      "short": "",
+      "acronyms": [
+        "GMDS/GI-1"
+      ],
+      "url": "https://www.gmds.de/aktivitaeten/medizinische-informatik/arbeitsgruppenseiten/archivierung-von-krankenunterlagen-aku/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-gmdsgi3",
+      "type": "AK",
+      "name": "GMDS-AG/GI-AK Informationssysteme im Gesundheitswesen",
+      "acronym": "GMDS/GI-3",
+      "short": "",
+      "acronyms": [
+        "GMDS/GI-3"
+      ],
+      "url": "https://www.gmds.de/aktivitaeten/medizinische-informatik/arbeitsgruppenseiten/informationssysteme-im-gesundheitswesen-kis/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-gmdsgi4",
+      "type": "AK",
+      "name": "GMDS-AG/GI-AK Medizin Controlling",
+      "acronym": "GMDS/GI-4",
+      "short": "",
+      "acronyms": [
+        "GMDS/GI-4"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": true,
+      "closedNote": "2015 nicht mehr auf Webseite"
+    },
+    {
+      "id": "ak-gmdsgi6",
+      "type": "AK",
+      "name": "GMDS-AG/GI-AK Methoden und Werkzeuge für das Management von Krankenhausinformationssystemen",
+      "acronym": "GMDS/GI-6",
+      "short": "",
+      "acronyms": [
+        "GMDS/GI-6"
+      ],
+      "url": "https://www.gmds.de/aktivitaeten/medizinische-informatik/arbeitsgruppenseiten/methoden-und-werkzeuge-fuer-das-management-von-krankenhausinformationssystemen-mwm/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-gmdsgi7",
+      "type": "AK",
+      "name": "GMDS-AG/GI-AK Mobile Informationstechnologie in der Medizin",
+      "acronym": "GMDS/GI-7",
+      "short": "",
+      "acronyms": [
+        "GMDS/GI-7"
+      ],
+      "url": "https://www.gmds.de/aktivitaeten/medizinische-informatik/arbeitsgruppenseiten/mobile-informationstechnologie-in-der-medizin-mocomed/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-gmdsgi2",
+      "type": "AK",
+      "name": "GMDS-AG/GI-AK Technologiegestütztes Lehren und Lernen in der Medizin",
+      "acronym": "GMDS/GI-2",
+      "short": "",
+      "acronyms": [
+        "GMDS/GI-2"
+      ],
+      "url": "https://www.gmds.de/aktivitaeten/medizinische-informatik/arbeitsgruppenseiten/technologiegestuetztes-lehren-und-lernen-in-der-medizin-tell-gmds-ag-und-gi-arbeitskreis/",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-aksicherh",
+      "type": "AK",
+      "name": "Sicherheit von computergestützten Chirurgiesystemen",
+      "acronym": "AK-Sicherh",
+      "short": "",
+      "acronyms": [
+        "AK-Sicherh"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "ILW"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-bil",
+      "type": "FG",
+      "name": "Bayerische Informatiklehrkräfte",
+      "acronym": "BIL",
+      "short": "BIL",
+      "acronyms": [
+        "BIL"
+      ],
+      "url": "https://fg-bil.gi.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-bbi",
+      "type": "FG",
+      "name": "Berufliche Bildung in Informatik",
+      "acronym": "BBI",
+      "short": "BBI",
+      "acronyms": [
+        "BBI"
+      ],
+      "url": "http://fg-bbi.gi.de/",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-bit",
+      "type": "FG",
+      "name": "Bildungstechnologien",
+      "acronym": "BiT",
+      "short": "BiT",
+      "acronyms": [
+        "BiT",
+        "WI-BiT"
+      ],
+      "url": "https://fg-bildungstechnologien.gi.de",
+      "fachbereiche": [
+        "IAD",
+        "MCI",
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ddi",
+      "type": "FG",
+      "name": "Didaktik der Informatik",
+      "acronym": "DDI",
+      "short": "DDI",
+      "acronyms": [
+        "DDI"
+      ],
+      "url": "https://fg-ddi.gi.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-hrpi",
+      "type": "FG",
+      "name": "Hessische und Rheinland-Pfälzische Informatiklehrkräfte",
+      "acronym": "HRPI",
+      "short": "HRPI",
+      "acronyms": [
+        "HRPI"
+      ],
+      "url": "http://fg-hrpi.gi.de/",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ish",
+      "type": "FG",
+      "name": "Informatik in Studiengängen an Hochschulen",
+      "acronym": "ISH",
+      "short": "ISH",
+      "acronyms": [
+        "ISH"
+      ],
+      "url": "http://fg-ish.gi.de/",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ibbb",
+      "type": "FG",
+      "name": "Informatik-Bildung in Berlin und Brandenburg",
+      "acronym": "IBBB",
+      "short": "IBBB",
+      "acronyms": [
+        "IBBB"
+      ],
+      "url": "https://fg-ibbb.gi.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-illbw",
+      "type": "FG",
+      "name": "Informatiklehrerinnen und -lehrer Baden-Württemberg",
+      "acronym": "ILL-BW",
+      "short": "ILL-BW",
+      "acronyms": [
+        "ILL-BW"
+      ],
+      "url": "https://fg-illbw.gi.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ibmv",
+      "type": "FG",
+      "name": "Informatische Bildung in Mecklenburg-Vorpommern",
+      "acronym": "IBMV",
+      "short": "IBMV",
+      "acronyms": [
+        "IBMV"
+      ],
+      "url": "https://fg-ibmv.gi.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ibn",
+      "type": "FG",
+      "name": "Informatische Bildung in NRW",
+      "acronym": "IBN",
+      "short": "IBN",
+      "acronyms": [
+        "IBN"
+      ],
+      "url": "https://informatiktag-nrw.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ibnb",
+      "type": "FG",
+      "name": "Informatische Bildung in Niedersachsen und Bremen",
+      "acronym": "IBNB",
+      "short": "IBNB",
+      "acronyms": [
+        "IBNB"
+      ],
+      "url": "https://fg-ibnb.gi.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ibisa",
+      "type": "FG",
+      "name": "Informatische Bildung in Sachsen",
+      "acronym": "IBiSa",
+      "short": "IBiSa",
+      "acronyms": [
+        "IBiSa"
+      ],
+      "url": "https://fg-ibisath.gi.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ibst",
+      "type": "FG",
+      "name": "Informatische Bildung in Sachsen-Anhalt",
+      "acronym": "IBST",
+      "short": "IBST",
+      "acronyms": [
+        "IBST"
+      ],
+      "url": "https://fg-ibst.gi.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-shhill",
+      "type": "FG",
+      "name": "Informatische Bildung in Schleswig-Holstein und Hamburg",
+      "acronym": "SH-HILL",
+      "short": "SH-HILL",
+      "acronyms": [
+        "SH-HILL"
+      ],
+      "url": "https://fg-sh-hill.gi.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ibith",
+      "type": "FG",
+      "name": "Informatische Bildung in Thüringen",
+      "acronym": "IBiTh",
+      "short": "IBiTh",
+      "acronyms": [
+        "IBiTh"
+      ],
+      "url": "https://fg-ibith.gi.de/",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-ibs",
+      "type": "FA",
+      "name": "Informatische Bildung in Schulen",
+      "acronym": "IBS",
+      "short": "IBS",
+      "acronyms": [
+        "IBS"
+      ],
+      "url": "https://fa-ibs.gi.de",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-aksii",
+      "type": "AK",
+      "name": "Bildungsstandards Informatik für die Sekundarstufe II",
+      "acronym": "AK-SII",
+      "short": "",
+      "acronyms": [
+        "AK-SII"
+      ],
+      "url": "https://fa-ibs.gi.de/ibs/arbeitskreise.html",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": true,
+      "closedNote": "geschlossen, 2019"
+    },
+    {
+      "id": "ak-akelearn",
+      "type": "AK",
+      "name": "E-Learning/Bildungstechnologien in Schulen",
+      "acronym": "AK-ELEarn",
+      "short": "",
+      "acronyms": [
+        "AK-ELEarn"
+      ],
+      "url": "https://fg-bildungstechnologien.gi.de/fachgruppe/arbeitskreise/ak-bildungstechnologien-in-schulen",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akelelean",
+      "type": "AK",
+      "name": "Learning Analytics",
+      "acronym": "AK-ELELeAn",
+      "short": "",
+      "acronyms": [
+        "AK-ELELeAn"
+      ],
+      "url": "https://fg-elearning.gi.de/arbeitskreise",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-aklbildg",
+      "type": "AK",
+      "name": "Lehrkräftebildung Informatik",
+      "acronym": "AK-L-Bildg",
+      "short": "",
+      "acronyms": [
+        "AK-L-Bildg"
+      ],
+      "url": "https://fb-iad.gi.de/fachbereich/gliederung",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akelestan",
+      "type": "AK",
+      "name": "Standards, Evaluation und Qualität",
+      "acronym": "AK-ELEStan",
+      "short": "",
+      "acronyms": [
+        "AK-ELEStan"
+      ],
+      "url": "https://fb-iad.gi.de/fachbereich/gliederung",
+      "fachbereiche": [
+        "IAD"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-css",
+      "type": "FG",
+      "name": "Computational Social Sciences",
+      "acronym": "CSS",
+      "short": "CSS",
+      "acronyms": [
+        "CSS"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "IUG"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-dina",
+      "type": "FG",
+      "name": "Digitalisierung und Nachhaltigkeit",
+      "acronym": "DiNa",
+      "short": "DiNa",
+      "acronyms": [
+        "DiNa"
+      ],
+      "url": "https://fg-dina.gi.de",
+      "fachbereiche": [
+        "IUG"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-frauinform",
+      "type": "FG",
+      "name": "Frauen und Informatik",
+      "acronym": "FRAUINFORM",
+      "short": "FRAUINFORM",
+      "acronyms": [
+        "FRAUINFORM"
+      ],
+      "url": "https://fg-frauen-informatik.gi.de",
+      "fachbereiche": [
+        "IUG"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-infohist",
+      "type": "FG",
+      "name": "Informatik und Computergeschichte",
+      "acronym": "InfoHist",
+      "short": "InfoHist",
+      "acronyms": [
+        "InfoHist"
+      ],
+      "url": "https://fg-infohist.gi.de",
+      "fachbereiche": [
+        "IUG"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-infdh",
+      "type": "FG",
+      "name": "Informatik und Digital Humanities",
+      "acronym": "InfDH",
+      "short": "InfDH",
+      "acronyms": [
+        "InfDH"
+      ],
+      "url": "https://infdh.gi.de/",
+      "fachbereiche": [
+        "IUG"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ie",
+      "type": "FG",
+      "name": "Informatik und Ethik",
+      "acronym": "IE",
+      "short": "IE",
+      "acronyms": [
+        "IE"
+      ],
+      "url": "https://fg-ie.gi.de",
+      "fachbereiche": [
+        "IUG"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-inklusion",
+      "type": "FG",
+      "name": "Informatik und Inklusion",
+      "acronym": "Inklusion",
+      "short": "",
+      "acronyms": [
+        "Inklusion"
+      ],
+      "url": "https://fg-inklusion.gi.de",
+      "fachbereiche": [
+        "IUG",
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-iuse",
+      "type": "FG",
+      "name": "Informatik und soziale Entwicklung",
+      "acronym": "IuSE",
+      "short": "IuSE",
+      "acronyms": [
+        "IuSE"
+      ],
+      "url": "http://fg-ise.gi.de/",
+      "fachbereiche": [
+        "IUG"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-internet",
+      "type": "FG",
+      "name": "Internet und Gesellschaft",
+      "acronym": "Internet",
+      "short": "",
+      "acronyms": [
+        "Internet"
+      ],
+      "url": "https://fg-internet.gi.de",
+      "fachbereiche": [
+        "IUG"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akartcomp",
+      "type": "AK",
+      "name": "Art + Computation",
+      "acronym": "AK-Art-Comp",
+      "short": "",
+      "acronyms": [
+        "AK-Art-Comp"
+      ],
+      "url": "https://ak-artcomp.gi.de",
+      "fachbereiche": [
+        "IUG"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-abis",
+      "type": "FG",
+      "name": "Adaptivität und Benutzermodellierung in interaktiven Softwaresystemen",
+      "acronym": "ABIS",
+      "short": "ABIS",
+      "acronyms": [
+        "ABIS"
+      ],
+      "url": "https://fb-ki.gi.de/abis/",
+      "fachbereiche": [
+        "KI",
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-assm",
+      "type": "FG",
+      "name": "Agentische Systeme und Soziale Mechanismen",
+      "acronym": "ASSM",
+      "short": "ASSM",
+      "acronyms": [
+        "ASSM"
+      ],
+      "url": "https://fb-ki.gi.de/assm",
+      "fachbereiche": [
+        "KI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-dedsys",
+      "type": "FG",
+      "name": "Deduktionssysteme",
+      "acronym": "DedSys",
+      "short": "DedSys",
+      "acronyms": [
+        "DedSys"
+      ],
+      "url": "https://fb-ki.gi.de/dedsys/",
+      "fachbereiche": [
+        "KI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-deklprog",
+      "type": "FG",
+      "name": "Deklarative Programmierung",
+      "acronym": "DeklProg",
+      "short": "DeklProg",
+      "acronyms": [
+        "DeklProg"
+      ],
+      "url": "https://fb-ki.gi.de/deklprog/",
+      "fachbereiche": [
+        "KI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-kdml",
+      "type": "FG",
+      "name": "Knowledge Discovery, Data Mining und Maschinelles Lernen",
+      "acronym": "KDML",
+      "short": "KDML",
+      "acronyms": [
+        "KDML"
+      ],
+      "url": "https://fb-ki.gi.de/kdml/",
+      "fachbereiche": [
+        "KI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-kognition",
+      "type": "FG",
+      "name": "Kognition",
+      "acronym": "Kognition",
+      "short": "",
+      "acronyms": [
+        "Kognition"
+      ],
+      "url": "https://fb-ki.gi.de/kognition/",
+      "fachbereiche": [
+        "KI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-puk",
+      "type": "FG",
+      "name": "Planen/Scheduling und Konfigurieren/Entwerfen",
+      "acronym": "PuK",
+      "short": "PuK",
+      "acronyms": [
+        "PuK"
+      ],
+      "url": "https://fb-ki.gi.de/puk/",
+      "fachbereiche": [
+        "KI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wm",
+      "type": "FG",
+      "name": "Wissensmanagement",
+      "acronym": "WM",
+      "short": "WM",
+      "acronyms": [
+        "WM",
+        "WI-WM"
+      ],
+      "url": "https://fb-ki.gi.de/wm/",
+      "fachbereiche": [
+        "KI",
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wr",
+      "type": "FG",
+      "name": "Wissensrepräsentation und Schließen",
+      "acronym": "WR",
+      "short": "WR",
+      "acronyms": [
+        "WR"
+      ],
+      "url": "https://fb-ki.gi.de/wr/",
+      "fachbereiche": [
+        "KI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akextrasafe",
+      "type": "AK",
+      "name": "Explainability, Transparency, and Safety",
+      "acronym": "AK ExTraSafe",
+      "short": "",
+      "acronyms": [
+        "AK ExTraSafe"
+      ],
+      "url": "https://fb-ki.gi.de/extrasafe",
+      "fachbereiche": [
+        "KI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akik",
+      "type": "AK",
+      "name": "Interdisziplinäres Kolleg",
+      "acronym": "AK IK",
+      "short": "",
+      "acronyms": [
+        "AK IK"
+      ],
+      "url": "https://fb-ki.gi.de/ak-ik/",
+      "fachbereiche": [
+        "KI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-aieducation",
+      "type": "AK",
+      "name": "KI und Schulen",
+      "acronym": "AI & Education",
+      "short": "AI & Education",
+      "acronyms": [
+        "AI & Education"
+      ],
+      "url": "https://fb-ki.gi.de/gliederungen/ak-ki-in-schulen-kis",
+      "fachbereiche": [
+        "KI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-bgi",
+      "type": "FG",
+      "name": "Be-greifbare Interaktion",
+      "acronym": "BGI",
+      "short": "BGI",
+      "acronyms": [
+        "BGI"
+      ],
+      "url": "http://fgbgi.mensch-und-computer.de",
+      "fachbereiche": [
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-cscw",
+      "type": "FG",
+      "name": "CSCW & Social Computing",
+      "acronym": "CSCW",
+      "short": "",
+      "acronyms": [
+        "CSCW",
+        "WI-CSCW"
+      ],
+      "url": "https://fg-cscw.gi.de",
+      "fachbereiche": [
+        "MCI",
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-isy",
+      "type": "FG",
+      "name": "Interaktive Systeme",
+      "acronym": "ISY",
+      "short": "ISY",
+      "acronyms": [
+        "ISY"
+      ],
+      "url": "https://fg-isy.gi.de",
+      "fachbereiche": [
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-mi",
+      "type": "FG",
+      "name": "Medieninformatik",
+      "acronym": "MI",
+      "short": "MI",
+      "acronyms": [
+        "MI"
+      ],
+      "url": "https://fg-mi.gi.de",
+      "fachbereiche": [
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-nki",
+      "type": "FG",
+      "name": "Nutzerzentrierte Künstliche Intelligenz",
+      "acronym": "NKI",
+      "short": "NKI",
+      "acronyms": [
+        "NKI"
+      ],
+      "url": "https://fb-mci.gi.de/fachbereich/fachgruppen",
+      "fachbereiche": [
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-pd",
+      "type": "FG",
+      "name": "Partizipation",
+      "acronym": "PD",
+      "short": "PD",
+      "acronyms": [
+        "PD"
+      ],
+      "url": "https://fg-partizipation.gi.de",
+      "fachbereiche": [
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-swergo",
+      "type": "FG",
+      "name": "Software-Ergonomie",
+      "acronym": "SW-ERGO",
+      "short": "SW-ERGO",
+      "acronyms": [
+        "SW-ERGO"
+      ],
+      "url": "https://fb-mci.gi.de/fachgruppen/",
+      "fachbereiche": [
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-usesafesec",
+      "type": "FG",
+      "name": "Usable Safety and Security",
+      "acronym": "UseSafeSec",
+      "short": "UseSafeSec",
+      "acronyms": [
+        "UseSafeSec"
+      ],
+      "url": "https://fg-usesafesec.gi.de",
+      "fachbereiche": [
+        "MCI",
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-aknachw",
+      "type": "AK",
+      "name": "Nachwuchsförderung und Nachwuchsgewinnung",
+      "acronym": "AK Nachw.",
+      "short": "",
+      "acronyms": [
+        "AK Nachw."
+      ],
+      "url": "https://fb-mci.gi.de/fachbereich/arbeitskreise",
+      "fachbereiche": [
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akpudl",
+      "type": "AK",
+      "name": "Publikationen und Digital Libraries",
+      "acronym": "AK PuDL",
+      "short": "",
+      "acronyms": [
+        "AK PuDL"
+      ],
+      "url": "https://fb-mci.gi.de/fachbereich/arbeitskreise",
+      "fachbereiche": [
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akstrategien",
+      "type": "AK",
+      "name": "Strategien und Kommunikation",
+      "acronym": "AK Strategien",
+      "short": "",
+      "acronyms": [
+        "AK Strategien"
+      ],
+      "url": "https://fb-mci.gi.de/fachbereich/arbeitskreise",
+      "fachbereiche": [
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-aktagung",
+      "type": "AK",
+      "name": "Tagungen",
+      "acronym": "AK Tagung",
+      "short": "",
+      "acronyms": [
+        "AK Tagung"
+      ],
+      "url": "https://fb-mci.gi.de/fachbereich/arbeitskreise",
+      "fachbereiche": [
+        "MCI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ada",
+      "type": "FG",
+      "name": "Ada, Zuverlässige Software-Systeme",
+      "acronym": "Ada",
+      "short": "",
+      "acronyms": [
+        "Ada"
+      ],
+      "url": "http://fg-ada.gi.de/",
+      "fachbereiche": [
+        "SICHERHEIT",
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-krypto",
+      "type": "FG",
+      "name": "Angewandte Kryptologie",
+      "acronym": "KRYPTO",
+      "short": "",
+      "acronyms": [
+        "KRYPTO"
+      ],
+      "url": "http://fg-krypto.gi.de/",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-biosig",
+      "type": "FG",
+      "name": "Biometrik und elektronische Signaturen",
+      "acronym": "BIOSIG",
+      "short": "BIOSIG",
+      "acronyms": [
+        "BIOSIG"
+      ],
+      "url": "http://fg-biosig.gi.de/",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-pet",
+      "type": "FG",
+      "name": "Datenschutzfördernde Technik (Privacy Enhancing Technologies)",
+      "acronym": "PET",
+      "short": "PET",
+      "acronyms": [
+        "PET"
+      ],
+      "url": "https://fg-pet.gi.de",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ecom",
+      "type": "FG",
+      "name": "E-Commerce, E-Government und Sicherheit",
+      "acronym": "ECOM",
+      "short": "ECOM",
+      "acronyms": [
+        "ECOM"
+      ],
+      "url": "http://fg-ecom.gi.de/",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-encress",
+      "type": "FG",
+      "name": "ENCRESS (Zuverlässigkeit und Sicherheit software-basierter Systeme)",
+      "acronym": "ENCRESS",
+      "short": "",
+      "acronyms": [
+        "ENCRESS"
+      ],
+      "url": "http://www11.informatik.uni-erlangen.de/Encress/index.html",
+      "fachbereiche": [
+        "SICHERHEIT",
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-sidar",
+      "type": "FG",
+      "name": "Security Incident Detection and Response",
+      "acronym": "SIDAR",
+      "short": "SIDAR",
+      "acronyms": [
+        "SIDAR"
+      ],
+      "url": "https://fg-sidar.gi.de",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ezqn",
+      "type": "FG",
+      "name": "Evaluation, Zertifizierung, Qualitätssicherung, Normung",
+      "acronym": "EZQN",
+      "short": "EZQN",
+      "acronyms": [
+        "EZQN"
+      ],
+      "url": "http://fg-ezqn.gi.de/",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-fers",
+      "type": "FG",
+      "name": "Fehlertolerierende Rechensysteme",
+      "acronym": "FERS",
+      "short": "FERS",
+      "acronyms": [
+        "FERS"
+      ],
+      "url": "https://fg-fers.gi.de",
+      "fachbereiche": [
+        "SICHERHEIT",
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-fomsess",
+      "type": "FG",
+      "name": "Formale Methoden und Software Engineering für sichere Systeme",
+      "acronym": "FoMSESS",
+      "short": "FoMSESS",
+      "acronyms": [
+        "FoMSESS"
+      ],
+      "url": "http://fg-fomsess.gi.de/",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-secmgt",
+      "type": "FG",
+      "name": "Management von Informationssicherheit",
+      "acronym": "SECMGT",
+      "short": "SECMGT",
+      "acronyms": [
+        "SECMGT"
+      ],
+      "url": "http://fg-secmgt.gi.de/",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-netsec",
+      "type": "FG",
+      "name": "Sicherheit in Mobil- und Festnetzen",
+      "acronym": "NetSEC",
+      "short": "NetSEC",
+      "acronyms": [
+        "NetSEC"
+      ],
+      "url": "http://fg-netsec.gi.de/",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akdsitsicher",
+      "type": "AK",
+      "name": "Datenschutz und IT-Sicherheit",
+      "acronym": "AK DS+IT-Sicher",
+      "short": "",
+      "acronyms": [
+        "AK DS+IT-Sicher"
+      ],
+      "url": "http://ak-datenschutz.gi.de",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akdatsich",
+      "type": "AK",
+      "name": "AK Datenschutz und IT-Sicherheit",
+      "acronym": "AK DatSich",
+      "short": "",
+      "acronyms": [
+        "AK DatSich"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": true,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-begriff",
+      "type": "AK",
+      "name": "Begriffsbildung",
+      "acronym": "Begriff",
+      "short": "",
+      "acronyms": [
+        "Begriff"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "SICHERHEIT"
+      ],
+      "closed": true,
+      "closedNote": "geschlossen, 19.11.14"
+    },
+    {
+      "id": "fg-arc",
+      "type": "FG",
+      "name": "Architekturen",
+      "acronym": "ARC",
+      "short": "ARC",
+      "acronyms": [
+        "ARC"
+      ],
+      "url": "https://fg-arc.gi.de/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ase",
+      "type": "FG",
+      "name": "Automotive Software Engineering",
+      "acronym": "ASE",
+      "short": "ASE",
+      "acronyms": [
+        "ASE"
+      ],
+      "url": "https://fg-ase.gi.de/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-metriken",
+      "type": "FG",
+      "name": "Measurement & Data Science",
+      "acronym": "Metriken",
+      "short": "Metriken",
+      "acronyms": [
+        "Metriken"
+      ],
+      "url": "https://fg-data-science.gi.de/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-sr",
+      "type": "FG",
+      "name": "Programmiersprachen und Rechenkonzepte",
+      "acronym": "SR",
+      "short": "SR",
+      "acronyms": [
+        "SR"
+      ],
+      "url": "https://fg-sr.gi.de",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-re",
+      "type": "FG",
+      "name": "Requirements Engineering",
+      "acronym": "RE",
+      "short": "RE",
+      "acronyms": [
+        "RE"
+      ],
+      "url": "http://fg-re.gi.de/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-rse",
+      "type": "FG",
+      "name": "Research Software Engineering",
+      "acronym": "RSE",
+      "short": "RSE",
+      "acronyms": [
+        "RSE"
+      ],
+      "url": "https://fg-rse.gi.de",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-sre",
+      "type": "FG",
+      "name": "Software-Reengineering",
+      "acronym": "SRE",
+      "short": "SRE",
+      "acronyms": [
+        "SRE"
+      ],
+      "url": "http://fg-sre.gi.de/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-st",
+      "type": "FG",
+      "name": "Softwaretechnik",
+      "acronym": "ST",
+      "short": "ST",
+      "acronyms": [
+        "ST"
+      ],
+      "url": "https://fg-swt.gi.de",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-tav",
+      "type": "FG",
+      "name": "Test, Analyse und Verifikation von Software",
+      "acronym": "TAV",
+      "short": "TAV",
+      "acronyms": [
+        "TAV"
+      ],
+      "url": "http://fg-tav.gi.de/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akberufsb",
+      "type": "AK",
+      "name": "Berufsbild Software-Tester",
+      "acronym": "AK-Berufsb",
+      "short": "",
+      "acronyms": [
+        "AK-Berufsb"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-bsoa",
+      "type": "AK",
+      "name": "Bewertung serviceorientierte Architekturen",
+      "acronym": "bsoa",
+      "short": "bsoa",
+      "acronyms": [
+        "bsoa"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-dase",
+      "type": "AK",
+      "name": "Data-Centric Software and Explainability",
+      "acronym": "DaSE",
+      "short": "DaSE",
+      "acronyms": [
+        "DaSE"
+      ],
+      "url": "https://ak-dase.gi.de",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akbegriff",
+      "type": "AK",
+      "name": "Informatik-Begriffsnetz",
+      "acronym": "AK-Begriff",
+      "short": "",
+      "acronyms": [
+        "AK-Begriff",
+        "WI-AK-Begr"
+      ],
+      "url": "http://www.informatikbegriffsnetz.de/",
+      "fachbereiche": [
+        "SWT",
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-mbees",
+      "type": "AK",
+      "name": "Modellbasierte Entwicklung eingebetteter Systeme",
+      "acronym": "MBEES",
+      "short": "MBEES",
+      "acronyms": [
+        "MBEES"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akoss",
+      "type": "AK",
+      "name": "Open Source Software",
+      "acronym": "AK-OSS",
+      "short": "",
+      "acronyms": [
+        "AK-OSS"
+      ],
+      "url": "https://ak-oss.gi.de/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akremana",
+      "type": "AK",
+      "name": "RE & Business Process Management, Konkurrenz oder Symbiose?",
+      "acronym": "AK-RE-Mana",
+      "short": "",
+      "acronyms": [
+        "AK-RE-Mana"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akrel",
+      "type": "AK",
+      "name": "RE und Lehre",
+      "acronym": "AK-REL",
+      "short": "",
+      "acronyms": [
+        "AK-REL"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akreux",
+      "type": "AK",
+      "name": "Requirements Engineering und User Experience",
+      "acronym": "AK-REUX",
+      "short": "",
+      "acronyms": [
+        "AK-REUX"
+      ],
+      "url": "https://ak-reux.gi.de",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akresoft",
+      "type": "AK",
+      "name": "Soft Skills Required",
+      "acronym": "AK-RE-Soft",
+      "short": "",
+      "acronyms": [
+        "AK-RE-Soft"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-aktestei",
+      "type": "AK",
+      "name": "Test eingebetteter Systeme",
+      "acronym": "AK-Test-ei",
+      "short": "",
+      "acronyms": [
+        "AK-Test-ei"
+      ],
+      "url": "http://www.systematic-testing.de/tav/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-toopmbt",
+      "type": "AK",
+      "name": "Testen objektorientierter Programme/Modellbasierter Test",
+      "acronym": "TOOP/MBT",
+      "short": "TOOP/MBT",
+      "acronyms": [
+        "TOOP/MBT"
+      ],
+      "url": "http://ak-toop.gi.de/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-aktm",
+      "type": "AK",
+      "name": "Testmanagement",
+      "acronym": "AK-TM",
+      "short": "",
+      "acronyms": [
+        "AK-TM"
+      ],
+      "url": "https://ak-tm.gi.de",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-aktraceab",
+      "type": "AK",
+      "name": "Traceability und Evolution",
+      "acronym": "AK-Traceab",
+      "short": "",
+      "acronyms": [
+        "AK-Traceab"
+      ],
+      "url": "http://ak-traceab.gi.de/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akmda",
+      "type": "AK",
+      "name": "Modellgetriebene Software-Architektur",
+      "acronym": "AK-MDA",
+      "short": "",
+      "acronyms": [
+        "AK-MDA"
+      ],
+      "url": "http://akmda.ipd.kit.edu/",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": true,
+      "closedNote": "aufgelöst"
+    },
+    {
+      "id": "ak-sepas",
+      "type": "AK",
+      "name": "Software Engineering für parallele Systeme",
+      "acronym": "SEPAS",
+      "short": "SEPAS",
+      "acronyms": [
+        "SEPAS"
+      ],
+      "url": "http://www.multicore-systems.org/separs",
+      "fachbereiche": [
+        "SWT"
+      ],
+      "closed": true,
+      "closedNote": "geschlossen, 03.2019"
+    },
+    {
+      "id": "fg-rssmethod",
+      "type": "FG",
+      "name": "Allgemeine Methodik und Unterstützung von Entwurfsprozessen für Schaltungen und Systeme",
+      "acronym": "RSS-Method",
+      "short": "",
+      "acronyms": [
+        "RSS-Method"
+      ],
+      "url": "http://rssfg1.fzi.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-aps",
+      "type": "FG",
+      "name": "Appliances, Personal and Smart Devices",
+      "acronym": "APS",
+      "short": "APS",
+      "acronyms": [
+        "APS"
+      ],
+      "url": "http://fg-aps.gi.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ah",
+      "type": "FG",
+      "name": "Architekturen für hochintegrierte Schaltungen",
+      "acronym": "AH",
+      "short": "AH",
+      "acronyms": [
+        "AH"
+      ],
+      "url": "http://fg-ah.gi.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-rssmodell",
+      "type": "FG",
+      "name": "Beschreibungssprachen und Modellierung von Schaltungen und Systemen",
+      "acronym": "RSS-Modell",
+      "short": "",
+      "acronyms": [
+        "RSS-Modell"
+      ],
+      "url": "http://projects.eas.iis.fraunhofer.de/fachgruppe4/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-bik",
+      "type": "FG",
+      "name": "Betrieb von Informations- und Kommunikationssystemen",
+      "acronym": "BIK",
+      "short": "BIK",
+      "acronyms": [
+        "BIK"
+      ],
+      "url": "https://fg-bik.gi.de",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-rtfg",
+      "type": "FG",
+      "name": "Echtzeitsysteme",
+      "acronym": "RT-FG",
+      "short": "RT",
+      "acronyms": [
+        "RT-FG"
+      ],
+      "url": "http://www.real-time.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-ei",
+      "type": "FG",
+      "name": "Energieinformatik",
+      "acronym": "EI",
+      "short": "EI",
+      "acronyms": [
+        "EI",
+        "WI-EINS"
+      ],
+      "url": "http://fg-wi-eins.gi.de/",
+      "fachbereiche": [
+        "TI",
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-rssanalog",
+      "type": "FG",
+      "name": "Entwurf analoger Schaltungen",
+      "acronym": "RSS-Analog",
+      "short": "",
+      "acronyms": [
+        "RSS-Analog"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-rsslayout",
+      "type": "FG",
+      "name": "Entwurf des Layouts von Schaltungen",
+      "acronym": "RSS-Layout",
+      "short": "",
+      "acronyms": [
+        "RSS-Layout"
+      ],
+      "url": "http://www.fachgruppe-layout.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-em",
+      "type": "FG",
+      "name": "Entwurf von Mikrosystemen",
+      "acronym": "EM",
+      "short": "EM",
+      "acronyms": [
+        "EM"
+      ],
+      "url": "http://www.mikrosystementwurf.eu/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-mmbfg",
+      "type": "FG",
+      "name": "Messung, Modellierung und Bewertung von Rechensystemen",
+      "acronym": "MMB-FG",
+      "short": "MMB",
+      "acronyms": [
+        "MMB-FG"
+      ],
+      "url": "https://mmb.ktr.wiai.uni-bamberg.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-rssverify",
+      "type": "FG",
+      "name": "Methoden des Entwurfs und der Verifikation digitaler Schaltungen und Systeme",
+      "acronym": "RSS-Verify",
+      "short": "",
+      "acronyms": [
+        "RSS-Verify"
+      ],
+      "url": "http://fg-rss-verify.gi.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-oc",
+      "type": "FG",
+      "name": "Organic Computing",
+      "acronym": "OC",
+      "short": "OC",
+      "acronyms": [
+        "OC"
+      ],
+      "url": "http://fg-oc.gi.de",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-pars",
+      "type": "FG",
+      "name": "Parallel-Algorithmen, -Rechnerstrukturen und Systemsoftware",
+      "acronym": "PARS",
+      "short": "PARS",
+      "acronyms": [
+        "PARS"
+      ],
+      "url": "http://fg-pars.gi.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-pii",
+      "type": "FG",
+      "name": "Physik, Informatik, Informationstechnik",
+      "acronym": "PII",
+      "short": "PII",
+      "acronyms": [
+        "PII"
+      ],
+      "url": "https://fg-pii.gi.de",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-robot",
+      "type": "FG",
+      "name": "Robotersysteme",
+      "acronym": "Robot",
+      "short": "",
+      "acronyms": [
+        "Robot"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-rsstest",
+      "type": "FG",
+      "name": "Testmethoden und Zuverlässigkeit von Schaltungen und Systemen",
+      "acronym": "RSS-Test",
+      "short": "RSS-Test",
+      "acronyms": [
+        "RSS-Test"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-arcs",
+      "type": "FA",
+      "name": "Architektur von Rechensystemen",
+      "acronym": "ARCS",
+      "short": "ARCS",
+      "acronyms": [
+        "ARCS"
+      ],
+      "url": "http://fa-arcs.gi.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-rtfa",
+      "type": "FA",
+      "name": "Echtzeit- und Autonome Systeme",
+      "acronym": "RT-FA",
+      "short": "RT",
+      "acronyms": [
+        "RT-FA"
+      ],
+      "url": "http://www.real-time.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-emfa",
+      "type": "FA",
+      "name": "Entwurf von Mikrosystemen",
+      "acronym": "EM/FA",
+      "short": "EM",
+      "acronyms": [
+        "EM/FA"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-mmb",
+      "type": "FA",
+      "name": "Messung, Modellierung und Bewertung von Rechensystemen",
+      "acronym": "MMB",
+      "short": "MMB",
+      "acronyms": [
+        "MMB"
+      ],
+      "url": "https://mmb.ktr.wiai.uni-bamberg.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-rss",
+      "type": "FA",
+      "name": "Rechnergestützter Schaltungs- und Systementwurf",
+      "acronym": "RSS",
+      "short": "RSS",
+      "acronyms": [
+        "RSS"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-robot",
+      "type": "FA",
+      "name": "Robotersysteme",
+      "acronym": "Robot",
+      "short": "",
+      "acronyms": [
+        "Robot"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-verfe",
+      "type": "FA",
+      "name": "Verlässlichkeit und Fehlertoleranz",
+      "acronym": "VerFe",
+      "short": "VerFe",
+      "acronyms": [
+        "VerFe"
+      ],
+      "url": "http://www11.informatik.uni-erlangen.de/Kooperationen/NatAg/FA/fa3.6.html",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akcurricu",
+      "type": "AK",
+      "name": "Curriculum Technische Informatik",
+      "acronym": "AK-Curricu",
+      "short": "",
+      "acronyms": [
+        "AK-Curricu"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akrtkosy",
+      "type": "AK",
+      "name": "Echtzeitfähige Kommunikationssysteme",
+      "acronym": "AK-RT-KoSy",
+      "short": "",
+      "acronyms": [
+        "AK-RT-KoSy"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akgcti",
+      "type": "AK",
+      "name": "Grand Challenges in der Technischen Informatik",
+      "acronym": "AK-GC-TI",
+      "short": "",
+      "acronyms": [
+        "AK-GC-TI"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-aklaufmas",
+      "type": "AK",
+      "name": "Laufmaschinen",
+      "acronym": "AK-Laufmas",
+      "short": "",
+      "acronyms": [
+        "AK-Laufmas"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akmedirob",
+      "type": "AK",
+      "name": "Medizinische Robotik",
+      "acronym": "AK-MediRob",
+      "short": "",
+      "acronyms": [
+        "AK-MediRob"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akpearla",
+      "type": "AK",
+      "name": "PEARL in der Ausbildung, PEARL-Sprachpflege",
+      "acronym": "AK-PEARL-A",
+      "short": "",
+      "acronyms": [
+        "AK-PEARL-A"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-roboc",
+      "type": "AK",
+      "name": "RoboCup",
+      "acronym": "RoboC",
+      "short": "",
+      "acronyms": [
+        "RoboC"
+      ],
+      "url": "http://www.robocup.de/",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akrobarch",
+      "type": "AK",
+      "name": "Roboterarchitektur",
+      "acronym": "AK-RobArch",
+      "short": "",
+      "acronyms": [
+        "AK-RobArch"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akservrob",
+      "type": "AK",
+      "name": "Serviceroboter",
+      "acronym": "AK-ServRob",
+      "short": "",
+      "acronyms": [
+        "AK-ServRob"
+      ],
+      "url": "http://wwwipr.ira.uka.de/~germ_rob/GI-FA/AK-Serviceroboter.html",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-akumweltm",
+      "type": "AK",
+      "name": "Umweltmodellierung und Bewegungsplanung",
+      "acronym": "AK-Umweltm",
+      "short": "",
+      "acronyms": [
+        "AK-Umweltm"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "TI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wibia",
+      "type": "FG",
+      "name": "Business Intelligence und Analytics",
+      "acronym": "WI-BIA",
+      "short": "WI-BIA",
+      "acronyms": [
+        "WI-BIA"
+      ],
+      "url": "https://fg-wi-bia.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wiec",
+      "type": "FG",
+      "name": "Electronic Commerce",
+      "acronym": "WI-EC",
+      "short": "WI-EC",
+      "acronyms": [
+        "WI-EC"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wiitc",
+      "type": "FG",
+      "name": "IT-Controlling",
+      "acronym": "WI-ITC",
+      "short": "WI-ITC",
+      "acronyms": [
+        "WI-ITC"
+      ],
+      "url": "https://fg-wi-itc.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wimobis",
+      "type": "FG",
+      "name": "Informationssystem-Architekturen: Modellierung betrieblicher Informationssysteme",
+      "acronym": "WI-MobIS",
+      "short": "WI-MobIS",
+      "acronyms": [
+        "WI-MobIS"
+      ],
+      "url": "https://fg-mobis.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wiisih",
+      "type": "FG",
+      "name": "Informationssysteme in Industrie und Handel",
+      "acronym": "WI-IS-IH",
+      "short": "WI-IS-IH",
+      "acronyms": [
+        "WI-IS-IH"
+      ],
+      "url": "https://fg-is-ih.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wiisfw",
+      "type": "FG",
+      "name": "Informationssysteme in der Finanzwirtschaft",
+      "acronym": "WI-IS-FW",
+      "short": "WI-IS-FW",
+      "acronyms": [
+        "WI-IS-FW"
+      ],
+      "url": "https://fg-if.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wiispw",
+      "type": "FG",
+      "name": "Informationssysteme in der Personalwirtschaft",
+      "acronym": "WI-IS-PW",
+      "short": "WI-IS-PW",
+      "acronyms": [
+        "WI-IS-PW"
+      ],
+      "url": "https://fb-wi.gi.de/fachbereich/fachgliederungen",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wipm",
+      "type": "FG",
+      "name": "Projektmanagement",
+      "acronym": "WI-PM",
+      "short": "WI-PM",
+      "acronyms": [
+        "WI-PM"
+      ],
+      "url": "https://fg-wi-pm.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wiprdm",
+      "type": "FG",
+      "name": "Software Produktmanagement",
+      "acronym": "WI-PrdM",
+      "short": "WI-PrdM",
+      "acronyms": [
+        "WI-PrdM"
+      ],
+      "url": "https://fg-wi-prdm.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wiswsm",
+      "type": "FG",
+      "name": "Software- und Service-Markt",
+      "acronym": "WI-SWSM",
+      "short": "WI-SWSM",
+      "acronyms": [
+        "WI-SWSM"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wisim",
+      "type": "FG",
+      "name": "Strategisches Informationsmanagement",
+      "acronym": "WI-SIM",
+      "short": "WI-SIM",
+      "acronyms": [
+        "WI-SIM"
+      ],
+      "url": "https://fg-wi-sim.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wivm",
+      "type": "FG",
+      "name": "Vorgehensmodelle für die betriebliche Anwendungsentwicklung",
+      "acronym": "WI-VM",
+      "short": "WI-VM",
+      "acronyms": [
+        "WI-VM"
+      ],
+      "url": "https://fg-wi-vm.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fg-wiakwi",
+      "type": "FG",
+      "name": "Wirtschaftsinformatik an Fachhochschulen",
+      "acronym": "WI-AKWI",
+      "short": "WI-AKWI",
+      "acronyms": [
+        "WI-AKWI"
+      ],
+      "url": "https://fg-wi-akwi.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "fa-wimaw",
+      "type": "FA",
+      "name": "Management der Anwendungsentwicklung und -wartung",
+      "acronym": "WI-MAW",
+      "short": "WI-MAW",
+      "acronyms": [
+        "WI-MAW"
+      ],
+      "url": "https://fa-wi-maw.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-wiasir",
+      "type": "AK",
+      "name": "Autonome Systeme, Institutionen und Recht",
+      "acronym": "WI-ASIR",
+      "short": "WI-ASIR",
+      "acronyms": [
+        "WI-ASIR"
+      ],
+      "url": "https://asir.uni-hohenheim.de/startseite",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-wiegov",
+      "type": "AK",
+      "name": "E-Government und E-Democracy",
+      "acronym": "WI-EGOV",
+      "short": "WI-EGOV",
+      "acronyms": [
+        "WI-EGOV"
+      ],
+      "url": "https://ak-wi-egov.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-wiivbera",
+      "type": "AK",
+      "name": "Informationsverarbeitungsbezogene Unternehmensberatung",
+      "acronym": "WI-IV-Bera",
+      "short": "",
+      "acronyms": [
+        "WI-IV-Bera"
+      ],
+      "url": "https://ak-iv-beratung.gi.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-wikobas",
+      "type": "AK",
+      "name": "Komponentenorientierte betriebliche Anwendungssysteme",
+      "acronym": "WI-KobAS",
+      "short": "WI-KobAS",
+      "acronyms": [
+        "WI-KobAS"
+      ],
+      "url": "http://www.fachkomponenten.de",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-wivmopexc",
+      "type": "AK",
+      "name": "Operational Excellence",
+      "acronym": "WI-VM-OpExc",
+      "short": "",
+      "acronyms": [
+        "WI-VM-OpExc"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-wiakrehoch",
+      "type": "AK",
+      "name": "Rahmenempfehlungen für die WI Hochschulausbildung",
+      "acronym": "WI-AK-ReHoch",
+      "short": "",
+      "acronyms": [
+        "WI-AK-ReHoch"
+      ],
+      "url": "",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    },
+    {
+      "id": "ak-wism",
+      "type": "AK",
+      "name": "Service Management",
+      "acronym": "WI-SM",
+      "short": "WI-SM",
+      "acronyms": [
+        "WI-SM"
+      ],
+      "url": "http://www.koeln-net.com/aksm/",
+      "fachbereiche": [
+        "WI"
+      ],
+      "closed": false,
+      "closedNote": ""
+    }
+  ],
+  "regionalgruppen": [
+    {
+      "id": "rg-karlsruhe",
+      "type": "RG",
+      "name": "Karlsruhe",
+      "acronym": "KAR",
+      "short": "",
+      "url": "https://rg-karlsruhe.gi.de",
+      "land": "Baden-Württemberg"
+    },
+    {
+      "id": "rg-rheinneckar",
+      "type": "RG",
+      "name": "Rhein-Neckar",
+      "acronym": "RHN",
+      "short": "",
+      "url": "https://rg-rhein-neckar.gi.de",
+      "land": "Baden-Württemberg"
+    },
+    {
+      "id": "rg-schwabenallgaeu",
+      "type": "RG",
+      "name": "Schwaben-Allgäu",
+      "acronym": "A",
+      "short": "",
+      "url": "https://rg-schwaben-allgaeu.gi.de",
+      "land": "Baden-Württemberg"
+    },
+    {
+      "id": "rg-stuttgartboeblingen",
+      "type": "RG",
+      "name": "Stuttgart/Böblingen",
+      "acronym": "S",
+      "short": "",
+      "url": "https://rg-stuttgart.gi.de",
+      "land": "Baden-Württemberg"
+    },
+    {
+      "id": "rg-suedbaden",
+      "type": "RG",
+      "name": "Südbaden",
+      "acronym": "SBA",
+      "short": "",
+      "url": "https://rg-suedbaden.gi.de",
+      "land": "Baden-Württemberg"
+    },
+    {
+      "id": "rg-ulmravensburg",
+      "type": "RG",
+      "name": "Ulm Ravensburg",
+      "acronym": "UlmR",
+      "short": "",
+      "url": "https://rg-ulm-ravensburg.gi.de",
+      "land": "Baden-Württemberg"
+    },
+    {
+      "id": "rg-mittelfranken",
+      "type": "RG",
+      "name": "Mittelfranken",
+      "acronym": "MF",
+      "short": "",
+      "url": "https://rg-mittelfranken.gi.de",
+      "land": "Bayern"
+    },
+    {
+      "id": "rg-muenchen",
+      "type": "RG",
+      "name": "München",
+      "acronym": "M",
+      "short": "",
+      "url": "https://rg-muenchen.gi.de",
+      "land": "Bayern"
+    },
+    {
+      "id": "rg-oberfranken",
+      "type": "RG",
+      "name": "Oberfranken",
+      "acronym": "OFR",
+      "short": "",
+      "url": "https://rg-oberfranken.gi.de",
+      "land": "Bayern"
+    },
+    {
+      "id": "rg-wuerzburg",
+      "type": "RG",
+      "name": "Würzburg",
+      "acronym": "WUE",
+      "short": "",
+      "url": "https://rg-wuerzburg.gi.de",
+      "land": "Bayern"
+    },
+    {
+      "id": "rg-berlinbrandenburg",
+      "type": "RG",
+      "name": "Berlin/Brandenburg",
+      "acronym": "B",
+      "short": "",
+      "url": "https://rg-berlin-brandenburg.gi.de",
+      "land": "Berlin"
+    },
+    {
+      "id": "rg-hamburg",
+      "type": "RG",
+      "name": "Hamburg",
+      "acronym": "HH",
+      "short": "",
+      "url": "https://rg-hamburg.gi.de",
+      "land": "Hamburg"
+    },
+    {
+      "id": "rg-mittelhessen",
+      "type": "RG",
+      "name": "Mittelhessen",
+      "acronym": "MHE",
+      "short": "",
+      "url": "https://rg-mittelhessen.gi.de",
+      "land": "Hessen"
+    },
+    {
+      "id": "rg-nordhessen",
+      "type": "RG",
+      "name": "Nordhessen",
+      "acronym": "NHES",
+      "short": "",
+      "url": "https://rg-nordhessen.gi.de",
+      "land": "Hessen"
+    },
+    {
+      "id": "rg-rheinmain",
+      "type": "RG",
+      "name": "Rhein-Main",
+      "acronym": "RHM",
+      "short": "",
+      "url": "https://rg-rhein-main.gi.de",
+      "land": "Hessen"
+    },
+    {
+      "id": "rg-rostockwismar",
+      "type": "RG",
+      "name": "Rostock/Wismar",
+      "acronym": "ROS",
+      "short": "",
+      "url": "https://rg-rostock.gi.de",
+      "land": "Mecklenburg-Vorpommern"
+    },
+    {
+      "id": "rg-braunschweigwolfsburg",
+      "type": "RG",
+      "name": "Braunschweig/Wolfsburg",
+      "acronym": "BS",
+      "short": "",
+      "url": "https://rg-braunschweig.gi.de",
+      "land": "Niedersachsen"
+    },
+    {
+      "id": "rg-hannover",
+      "type": "RG",
+      "name": "Hannover",
+      "acronym": "H",
+      "short": "",
+      "url": "https://rg-hannover.gi.de",
+      "land": "Niedersachsen"
+    },
+    {
+      "id": "rg-aachen",
+      "type": "RG",
+      "name": "Aachen",
+      "acronym": "AC",
+      "short": "",
+      "url": "https://rg-aachen.gi.de",
+      "land": "Nordrhein-Westfalen"
+    },
+    {
+      "id": "rg-koeln",
+      "type": "RG",
+      "name": "Köln",
+      "acronym": "K",
+      "short": "",
+      "url": "https://rg-koeln.gi.de",
+      "land": "Nordrhein-Westfalen"
+    },
+    {
+      "id": "rg-paderbornowl",
+      "type": "RG",
+      "name": "Paderborn / OWL",
+      "acronym": "OWL",
+      "short": "",
+      "url": "https://rg-paderborn.gi.de",
+      "land": "Nordrhein-Westfalen"
+    },
+    {
+      "id": "rg-ruhrgebiet",
+      "type": "RG",
+      "name": "Ruhrgebiet",
+      "acronym": "RU",
+      "short": "",
+      "url": "https://rg-ruhrgebiet.gi.de",
+      "land": "Nordrhein-Westfalen"
+    },
+    {
+      "id": "rg-kaiserslautern",
+      "type": "RG",
+      "name": "Kaiserslautern",
+      "acronym": "KL",
+      "short": "",
+      "url": "https://rg-kaiserslautern.gi.de",
+      "land": "Rheinland-Pfalz"
+    },
+    {
+      "id": "rg-dresden",
+      "type": "RG",
+      "name": "Dresden",
+      "acronym": "DDE",
+      "short": "",
+      "url": "https://rg-dresden.gi.de",
+      "land": "Sachsen"
+    },
+    {
+      "id": "rg-leipzig",
+      "type": "RG",
+      "name": "Leipzig",
+      "acronym": "L",
+      "short": "",
+      "url": "https://rg-leipzig.gi.de",
+      "land": "Sachsen"
+    },
+    {
+      "id": "rg-ilmenau",
+      "type": "RG",
+      "name": "Ilmenau",
+      "acronym": "IK",
+      "short": "",
+      "url": "https://rg-ilmenau.gi.de",
+      "land": "Thüringen"
+    },
+    {
+      "id": "rg-ostthueringenjena",
+      "type": "RG",
+      "name": "Ostthüringen/Jena",
+      "acronym": "THO",
+      "short": "",
+      "url": "https://rg-thueringen-ost.gi.de",
+      "land": "Thüringen"
+    }
+  ],
+  "gremien": {
+    "bodies": [
+      {
+        "id": "gr-jungegi",
+        "type": "GR",
+        "name": "Junge GI",
+        "description": "",
+        "links": [
+          {
+            "label": "Überregional mitmachen",
+            "url": "https://junge.gi.de/ueberregional-mitmachen"
+          },
+          {
+            "label": "Hochschulgruppe an meiner Hochschule",
+            "url": "https://junge.gi.de/hochschulgruppen/ueber-hochschulgruppen/"
+          }
+        ],
+        "roles": [
+          "stud"
+        ]
+      },
+      {
+        "id": "gr-juwi",
+        "type": "GR",
+        "name": "JuWi",
+        "description": "Beirat Junge Wissenschaft",
+        "links": [
+          {
+            "label": "JuWi, Beirat Junge Wissenschaft",
+            "url": "https://mb.gi.de/"
+          }
+        ],
+        "roles": [
+          "phd"
+        ]
+      },
+      {
+        "id": "gr-botschafterinnenundbotschafter",
+        "type": "GR",
+        "name": "Botschafterinnen und Botschafter",
+        "description": "",
+        "links": [
+          {
+            "label": "Botschafterinnen und Botschafter",
+            "url": "https://gi.de/netzwerk/hochschulen/botschafterinnen"
+          }
+        ],
+        "roles": [
+          "prof"
+        ]
+      },
+      {
+        "id": "gr-gibu",
+        "type": "GR",
+        "name": "GIBU",
+        "description": "Universitäten",
+        "links": [
+          {
+            "label": "GIBU, Universitäten",
+            "url": "https://gibu.gi.de/"
+          }
+        ],
+        "roles": [
+          "prof"
+        ]
+      },
+      {
+        "id": "gr-gibh",
+        "type": "GR",
+        "name": "GIBH",
+        "description": "Hochschulen für angewandte Wissenschaften",
+        "links": [
+          {
+            "label": "GIBH, Hochschulen für angewandte Wissenschaften",
+            "url": "https://gi.de/gibh"
+          }
+        ],
+        "roles": [
+          "prof"
+        ]
+      },
+      {
+        "id": "gr-korporativemitglieder",
+        "type": "GR",
+        "name": "Korporative Mitglieder",
+        "description": "",
+        "links": [
+          {
+            "label": "Korporative Mitglieder",
+            "url": "https://gi.de/netzwerk/partner/korporative-mitglieder"
+          }
+        ],
+        "roles": [
+          "biz"
+        ]
+      },
+      {
+        "id": "gr-giwi",
+        "type": "GR",
+        "name": "GIWI",
+        "description": "Wirtschaftsbeirat",
+        "links": [
+          {
+            "label": "GIWI, Wirtschaftsbeirat",
+            "url": "https://wirtschaft.gi.de/"
+          }
+        ],
+        "roles": [
+          "biz"
+        ]
+      },
+      {
+        "id": "gr-beiratfueritweiterbildung",
+        "type": "GR",
+        "name": "Beirat für IT-Weiterbildung",
+        "description": "",
+        "links": [
+          {
+            "label": "Beirat für IT-Weiterbildung",
+            "url": "https://gi.de/weiterbildung"
+          }
+        ],
+        "roles": [
+          "biz"
+        ]
+      },
+      {
+        "id": "gr-partnergesellschaften",
+        "type": "GR",
+        "name": "Partnergesellschaften",
+        "description": "",
+        "links": [
+          {
+            "label": "Partnergesellschaften",
+            "url": "https://gi.de/netzwerk/partner/partnergesellschaften"
+          }
+        ],
+        "roles": [
+          "intl"
+        ]
+      },
+      {
+        "id": "gr-ifip",
+        "type": "GR",
+        "name": "IFIP",
+        "description": "International Federation for Information Processing",
+        "links": [
+          {
+            "label": "IFIP, International Federation for Information Processing",
+            "url": "https://ifip.gi.de/"
+          }
+        ],
+        "roles": [
+          "intl"
+        ]
+      },
+      {
+        "id": "gr-praesidiumundvorstand",
+        "type": "GR",
+        "name": "Präsidium und Vorstand",
+        "description": "",
+        "links": [
+          {
+            "label": "Präsidium und Vorstand",
+            "url": "https://gi.de/ueber-uns/leitung"
+          }
+        ],
+        "roles": []
+      },
+      {
+        "id": "gr-praesidiumsarbeitskreise",
+        "type": "GR",
+        "name": "Präsidiumsarbeitskreise",
+        "description": "",
+        "links": [
+          {
+            "label": "Präsidiumsarbeitskreise",
+            "url": "https://gi.de/netzwerk/fachgremien/praesidiumsarbeitskreise"
+          }
+        ],
+        "roles": []
+      },
+      {
+        "id": "gr-sonstigegremien",
+        "type": "GR",
+        "name": "Sonstige Gremien",
+        "description": "",
+        "links": [
+          {
+            "label": "Sonstige Gremien",
+            "url": "https://gi.de/netzwerk/fachgremien/beiraete/sonstige-gremien"
+          }
+        ],
+        "roles": []
+      }
+    ],
+    "overviews": [
+      {
+        "label": "Alle Beiräte",
+        "url": "https://gi.de/netzwerk/fachgremien/beiraete"
+      }
+    ]
+  },
+  "guide": {
+    "intro": "Die GI ist gegliedert in Fachbereiche mit Fachgruppen, in Regional- und Hochschulgruppen vor Ort, und in Beiräte je Interessengruppe.",
+    "axes": [
+      {
+        "title": "Thema",
+        "text": "Inhaltliche Arbeit, bundesweit.",
+        "items": [
+          {
+            "term": "Fachbereich (FB)",
+            "text": "bündelt ein großes Gebiet",
+            "count": "FB"
+          },
+          {
+            "term": "Fachgruppe (FG)",
+            "text": "ein Einzelthema, hier tritt man bei",
+            "count": "FG"
+          },
+          {
+            "term": "Arbeitskreis (AK)",
+            "text": "klein, oft befristet",
+            "count": "AK"
+          },
+          {
+            "term": "Fachausschuss (FA)",
+            "text": "verbindet mehrere Fachgruppen",
+            "count": "FA"
+          }
+        ]
+      },
+      {
+        "title": "Ort",
+        "text": "Austausch vor Ort, alle Themen.",
+        "items": [
+          {
+            "term": "Regionalgruppe (RG)",
+            "text": "für alle, mit dem German Chapter of the ACM",
+            "count": "RG"
+          },
+          {
+            "term": "Hochschulgruppe (HG)",
+            "text": "Studierende, über die Junge GI",
+            "count": null
+          }
+        ]
+      },
+      {
+        "title": "Rolle",
+        "text": "Wer vertritt mich?",
+        "items": [
+          {
+            "term": "Beiräte",
+            "text": "einer je Interessengruppe, sieben insgesamt",
+            "count": null
+          },
+          {
+            "term": "Botschafterinnen und Botschafter",
+            "text": "an Hochschulen",
+            "count": null
+          }
+        ]
+      }
+    ],
+    "typeHelp": {
+      "FG": "Fachgruppe: ein Einzelthema, hier tritt man bei",
+      "FA": "Fachausschuss: verbindet mehrere Fachgruppen",
+      "AK": "Arbeitskreis: klein, oft befristet",
+      "RG": "Regionalgruppe: vor Ort, alle Themen"
+    },
+    "roles": [
+      {
+        "id": "stud",
+        "who": "Ich studiere oder mache eine Ausbildung",
+        "what": "Junge GI und Hochschulgruppen",
+        "links": [
+          [
+            "Junge GI, überregional mitmachen",
+            "https://junge.gi.de/ueberregional-mitmachen"
+          ],
+          [
+            "Hochschulgruppe an meiner Hochschule",
+            "https://junge.gi.de/hochschulgruppen/ueber-hochschulgruppen/"
+          ]
+        ],
+        "show": {
+          "door": "ort",
+          "land": "*"
+        },
+        "showLabel": "Regionalgruppen als erster Kontakt vor Ort"
+      },
+      {
+        "id": "phd",
+        "who": "Ich promoviere oder bin Postdoc",
+        "what": "Beirat Junge Wissenschaft",
+        "links": [
+          [
+            "JuWi, Beirat Junge Wissenschaft",
+            "https://mb.gi.de/"
+          ]
+        ],
+        "show": {
+          "door": "thema"
+        },
+        "showLabel": "Fachgruppe zu meinem Thema wählen"
+      },
+      {
+        "id": "prof",
+        "who": "Ich bin Professorin oder Professor",
+        "what": "GIBU für Universitäten, GIBH für HAW",
+        "links": [
+          [
+            "GIBU, Universitäten",
+            "https://gibu.gi.de/"
+          ],
+          [
+            "GIBH, Hochschulen für angewandte Wissenschaften",
+            "https://gi.de/gibh"
+          ],
+          [
+            "Botschafterin oder Botschafter werden",
+            "https://gi.de/netzwerk/hochschulen/botschafterinnen"
+          ]
+        ]
+      },
+      {
+        "id": "teach",
+        "who": "Ich unterrichte Informatik an einer Schule",
+        "what": "Fachgruppen je Bundesland",
+        "links": [
+          [
+            "Fachausschuss Informatische Bildung in Schulen",
+            "https://fa-ibs.gi.de"
+          ]
+        ],
+        "show": {
+          "door": "thema",
+          "fb": "IAD"
+        },
+        "showLabel": "Fachgruppen für Lehrkräfte"
+      },
+      {
+        "id": "biz",
+        "who": "Ich arbeite in einem Unternehmen",
+        "what": "Wirtschaftsbeirat, Weiterbildung, korporative Mitgliedschaft",
+        "links": [
+          [
+            "GIWI, Wirtschaftsbeirat",
+            "https://wirtschaft.gi.de/"
+          ],
+          [
+            "Beirat für IT-Weiterbildung",
+            "https://gi.de/weiterbildung"
+          ],
+          [
+            "Korporative Mitgliedschaft",
+            "https://gi.de/netzwerk/partner/korporative-mitglieder"
+          ]
+        ],
+        "show": {
+          "door": "thema",
+          "fb": "WI"
+        },
+        "showLabel": "Fachgruppen Wirtschaftsinformatik"
+      },
+      {
+        "id": "intl",
+        "who": "Ich will international vernetzt sein",
+        "what": "IFIP und Partnergesellschaften",
+        "links": [
+          [
+            "IFIP, International Federation for Information Processing",
+            "https://ifip.gi.de/"
+          ],
+          [
+            "Partnergesellschaften",
+            "https://gi.de/netzwerk/partner/partnergesellschaften"
+          ]
+        ]
+      }
+    ],
+    "gremien": [
+      {
+        "label": "Präsidium und Vorstand",
+        "url": "https://gi.de/ueber-uns/leitung"
+      },
+      {
+        "label": "Präsidiumsarbeitskreise",
+        "url": "https://gi.de/netzwerk/fachgremien/praesidiumsarbeitskreise"
+      },
+      {
+        "label": "Alle Beiräte",
+        "url": "https://gi.de/netzwerk/fachgremien/beiraete"
+      },
+      {
+        "label": "Sonstige Gremien",
+        "url": "https://gi.de/netzwerk/fachgremien/beiraete/sonstige-gremien"
+      },
+      {
+        "label": "Korporative Mitglieder",
+        "url": "https://gi.de/netzwerk/partner/korporative-mitglieder"
+      },
+      {
+        "label": "Partnergesellschaften",
+        "url": "https://gi.de/netzwerk/partner/partnergesellschaften"
+      },
+      {
+        "label": "Botschafterinnen und Botschafter",
+        "url": "https://gi.de/netzwerk/hochschulen/botschafterinnen"
+      }
+    ],
+    "hochschulLink": "https://junge.gi.de/hochschulgruppen/ueber-hochschulgruppen/",
+    "joinUrl": "https://meine.gi.de/mitgliedschaft/",
+    "membershipUrl": "https://gi.de/mitgliedschaft"
+  }
+}

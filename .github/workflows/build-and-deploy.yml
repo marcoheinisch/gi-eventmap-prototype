@@ -57,7 +57,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p site
-          cp index.html events.json site/
+          cp index.html explorer.html shared.css shared.js widget.css widget.js explorer.css explorer.js network.json events.json site/
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
