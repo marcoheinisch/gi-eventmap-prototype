@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marcoheinisch.github.io/gi-eventmap-prototype/sitemap.xml

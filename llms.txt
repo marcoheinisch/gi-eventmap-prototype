@@ -1,0 +1,22 @@
+# GI-Veranstaltungskarte und GI Explorer (inoffizieller Prototyp)
+
+> Kommende Veranstaltungen und die Gliederung der Gesellschaft für Informatik e.V. (GI) als statische Seite. Inoffiziell und unabhängig von der GI; alle Daten stammen von gi.de und verlinken dorthin. Die HTML-Seiten füllen sich erst per JavaScript. Wer die Inhalte maschinell lesen will, nimmt direkt die beiden JSON-Dateien unten.
+
+Basis-URL: https://marcoheinisch.github.io/gi-eventmap-prototype/
+
+## Daten
+
+- [events.json](https://marcoheinisch.github.io/gi-eventmap-prototype/events.json): Kommende Veranstaltungen der nächsten sechs Monate, montags und donnerstags neu erzeugt. Ein Array von Objekten mit `title`, `url` (Detailseite auf gi.de oder einer GI-Subdomain), `dateStart` und `dateEnd` (ISO-Datum, JJJJ-MM-TT), `category` (zum Beispiel "Konferenz", oder null), `city` (oder null), `lat` und `lng` (oder null), `online` (true/false). Beschreibungen sind nicht enthalten; sie stehen auf der verlinkten Detailseite.
+- [network.json](https://marcoheinisch.github.io/gi-eventmap-prototype/network.json): Gliederung der GI. `asOf` nennt den Stand. `fachbereiche` (`id`, `name`, `url`), `units` (Fachgruppen, Fachausschüsse und Arbeitskreise mit `id`, `type`, `name`, `acronyms`, `url`, `fachbereiche` als Liste von Fachbereich-IDs, `closed`), `regionalgruppen` (`id`, `name`, `acronym`, `url`, `land`), `gremien` (weitere Gremien wie Beiräte und Junge GI) und `guide` (Erklärtexte zum Aufbau der GI). `types` löst die Kürzel FG, FA, AK und RG auf.
+
+Eine Veranstaltung gehört zu einer Gruppe, wenn ihre `url` mit der `url` der Gruppe beginnt.
+
+## Seiten
+
+- [Veranstaltungskarte](https://marcoheinisch.github.io/gi-eventmap-prototype/index.html): Deutschlandkarte mit Liste, filterbar nach Ort und Monat.
+- [GI Explorer](https://marcoheinisch.github.io/gi-eventmap-prototype/explorer.html): Gliederung der GI mit Suche. `explorer.html?q=Suchbegriff` öffnet eine Suche, `explorer.html#<id einer Gruppe>` springt zu einer Gruppe.
+
+## Quelle
+
+- [Veranstaltungen auf gi.de](https://gi.de/aktuelles/veranstaltungen): Originalquelle der Veranstaltungsdaten.
+- [Repository](https://github.com/marcoheinisch/gi-eventmap-prototype): Quelltext und Beschreibung der Datenerzeugung.

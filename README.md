@@ -14,6 +14,8 @@ Live: https://marcoheinisch.github.io/gi-eventmap-prototype/
   kommenden Veranstaltungen der jeweiligen Gruppe. Er lädt `network.json` und `events.json`.
 - `shared.css` und `shared.js` enthalten, was beide Seiten nutzen: Farben, Schrift, Datumsformat und
   den Listeneintrag einer Veranstaltung.
+- `llms.txt` beschreibt Agenten und Crawlern die beiden JSON-Dateien; `robots.txt` und `sitemap.xml`
+  nennen die beiden Seiten. Beide HTML-Seiten verweisen per `<link rel="alternate">` auf die Daten.
 - `network.json` erzeugt `scripts/build-network.js` aus den gi.de-Daten in `material/` (Stand September
   2026). Eigene Inhalte kommen nicht hinzu. Veranstaltungen werden einer Gruppe zugeordnet, wenn ihre
   Adresse mit der Website der Gruppe beginnt.
